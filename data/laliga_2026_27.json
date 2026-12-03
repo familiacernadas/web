@@ -5,7 +5,7 @@
     "league": "LaLiga",
     "seasonLabel": "2026/27",
     "source": "ESPN + API-Football",
-    "generatedAt": "2026-12-01T23:54:36.937Z",
+    "generatedAt": "2026-12-03T05:04:08.512Z",
     "requestsThisRun": 27,
     "primarySource": "ESPN",
     "secondarySource": "API-Football",
@@ -86637,7 +86637,7 @@
         },
         "confidence": 0.5794,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.896Z",
+        "generatedAt": "2026-12-03T05:04:08.478Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -86742,7 +86742,7 @@
         },
         "confidence": 0.5794,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -86897,7 +86897,7 @@
         },
         "confidence": 0.4201,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.896Z",
+        "generatedAt": "2026-12-03T05:04:08.478Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -87002,7 +87002,7 @@
         },
         "confidence": 0.4201,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -87157,7 +87157,7 @@
         },
         "confidence": 0.4417,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.896Z",
+        "generatedAt": "2026-12-03T05:04:08.478Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -87262,7 +87262,7 @@
         },
         "confidence": 0.4417,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -87417,7 +87417,7 @@
         },
         "confidence": 0.9307,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.897Z",
+        "generatedAt": "2026-12-03T05:04:08.479Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -87522,7 +87522,7 @@
         },
         "confidence": 0.9307,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -87677,7 +87677,7 @@
         },
         "confidence": 0.4947,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.897Z",
+        "generatedAt": "2026-12-03T05:04:08.479Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -87782,7 +87782,7 @@
         },
         "confidence": 0.4947,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -87937,7 +87937,7 @@
         },
         "confidence": 0.4414,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.897Z",
+        "generatedAt": "2026-12-03T05:04:08.479Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -88042,7 +88042,7 @@
         },
         "confidence": 0.4414,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -88197,7 +88197,7 @@
         },
         "confidence": 0.4397,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.897Z",
+        "generatedAt": "2026-12-03T05:04:08.479Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -88302,7 +88302,7 @@
         },
         "confidence": 0.4397,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -88457,7 +88457,7 @@
         },
         "confidence": 0.5756,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.897Z",
+        "generatedAt": "2026-12-03T05:04:08.479Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -88562,7 +88562,7 @@
         },
         "confidence": 0.5756,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -88717,7 +88717,7 @@
         },
         "confidence": 0.7119,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.897Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -88822,7 +88822,7 @@
         },
         "confidence": 0.7119,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.920Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -88977,7 +88977,7 @@
         },
         "confidence": 0.4506,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -89082,7 +89082,7 @@
         },
         "confidence": 0.4506,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -89237,7 +89237,7 @@
         },
         "confidence": 0.7891,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -89342,7 +89342,7 @@
         },
         "confidence": 0.789,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -89497,7 +89497,7 @@
         },
         "confidence": 0.5547,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -89602,7 +89602,7 @@
         },
         "confidence": 0.5547,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -89757,7 +89757,7 @@
         },
         "confidence": 0.424,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -89862,7 +89862,7 @@
         },
         "confidence": 0.424,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -90017,7 +90017,7 @@
         },
         "confidence": 0.6906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -90122,7 +90122,7 @@
         },
         "confidence": 0.6906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -90277,7 +90277,7 @@
         },
         "confidence": 0.5469,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.480Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -90382,7 +90382,7 @@
         },
         "confidence": 0.5469,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -90537,7 +90537,7 @@
         },
         "confidence": 0.8855,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.898Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -90642,7 +90642,7 @@
         },
         "confidence": 0.8856,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -90797,7 +90797,7 @@
         },
         "confidence": 0.4461,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -90902,7 +90902,7 @@
         },
         "confidence": 0.4461,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -91057,7 +91057,7 @@
         },
         "confidence": 0.5499,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -91162,7 +91162,7 @@
         },
         "confidence": 0.5498,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -91317,7 +91317,7 @@
         },
         "confidence": 0.4849,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -91422,7 +91422,7 @@
         },
         "confidence": 0.4849,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -91577,7 +91577,7 @@
         },
         "confidence": 0.433,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -91682,7 +91682,7 @@
         },
         "confidence": 0.433,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -91837,7 +91837,7 @@
         },
         "confidence": 0.6956,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -91942,7 +91942,7 @@
         },
         "confidence": 0.6957,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -92097,7 +92097,7 @@
         },
         "confidence": 0.5332,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.481Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -92202,7 +92202,7 @@
         },
         "confidence": 0.5332,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.499Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -92357,7 +92357,7 @@
         },
         "confidence": 0.7174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.899Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -92462,7 +92462,7 @@
         },
         "confidence": 0.7174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.921Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -92617,7 +92617,7 @@
         },
         "confidence": 0.6308,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -92722,7 +92722,7 @@
         },
         "confidence": 0.6308,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -92877,7 +92877,7 @@
         },
         "confidence": 0.412,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -92982,7 +92982,7 @@
         },
         "confidence": 0.412,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -93137,7 +93137,7 @@
         },
         "confidence": 0.47,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -93242,7 +93242,7 @@
         },
         "confidence": 0.47,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -93397,7 +93397,7 @@
         },
         "confidence": 0.4414,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -93502,7 +93502,7 @@
         },
         "confidence": 0.4414,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -93657,7 +93657,7 @@
         },
         "confidence": 0.5201,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -93762,7 +93762,7 @@
         },
         "confidence": 0.5202,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -93917,7 +93917,7 @@
         },
         "confidence": 0.4983,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -94022,7 +94022,7 @@
         },
         "confidence": 0.4983,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -94177,7 +94177,7 @@
         },
         "confidence": 0.5666,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -94282,7 +94282,7 @@
         },
         "confidence": 0.5666,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -94437,7 +94437,7 @@
         },
         "confidence": 0.5724,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.900Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -94542,7 +94542,7 @@
         },
         "confidence": 0.5724,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -94697,7 +94697,7 @@
         },
         "confidence": 0.6816,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.482Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -94802,7 +94802,7 @@
         },
         "confidence": 0.6816,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -94957,7 +94957,7 @@
         },
         "confidence": 0.8255,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95062,7 +95062,7 @@
         },
         "confidence": 0.8255,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95217,7 +95217,7 @@
         },
         "confidence": 0.4317,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95322,7 +95322,7 @@
         },
         "confidence": 0.4317,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95477,7 +95477,7 @@
         },
         "confidence": 0.5626,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95582,7 +95582,7 @@
         },
         "confidence": 0.5626,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95737,7 +95737,7 @@
         },
         "confidence": 0.5055,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95842,7 +95842,7 @@
         },
         "confidence": 0.5055,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95997,7 +95997,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96102,7 +96102,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96257,7 +96257,7 @@
         },
         "confidence": 0.8181,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.901Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96362,7 +96362,7 @@
         },
         "confidence": 0.818,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.922Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96517,7 +96517,7 @@
         },
         "confidence": 0.546,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96622,7 +96622,7 @@
         },
         "confidence": 0.546,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.500Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96777,7 +96777,7 @@
         },
         "confidence": 0.512,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96882,7 +96882,7 @@
         },
         "confidence": 0.512,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97037,7 +97037,7 @@
         },
         "confidence": 0.5191,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.483Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97142,7 +97142,7 @@
         },
         "confidence": 0.5191,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97297,7 +97297,7 @@
         },
         "confidence": 0.5889,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97402,7 +97402,7 @@
         },
         "confidence": 0.5889,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97557,7 +97557,7 @@
         },
         "confidence": 0.5222,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97662,7 +97662,7 @@
         },
         "confidence": 0.5222,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97817,7 +97817,7 @@
         },
         "confidence": 0.4358,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97922,7 +97922,7 @@
         },
         "confidence": 0.4358,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98077,7 +98077,7 @@
         },
         "confidence": 0.4953,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98182,7 +98182,7 @@
         },
         "confidence": 0.4953,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98337,7 +98337,7 @@
         },
         "confidence": 0.5551,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.902Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98442,7 +98442,7 @@
         },
         "confidence": 0.5551,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98597,7 +98597,7 @@
         },
         "confidence": 0.7905,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.903Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98702,7 +98702,7 @@
         },
         "confidence": 0.7904,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98857,7 +98857,7 @@
         },
         "confidence": 0.8507,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.903Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98962,7 +98962,7 @@
         },
         "confidence": 0.8506,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99117,7 +99117,7 @@
         },
         "confidence": 0.8186,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.903Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99222,7 +99222,7 @@
         },
         "confidence": 0.8186,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99377,7 +99377,7 @@
         },
         "confidence": 0.4413,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.903Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99482,7 +99482,7 @@
         },
         "confidence": 0.4413,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99637,7 +99637,7 @@
         },
         "confidence": 0.4751,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.903Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99742,7 +99742,7 @@
         },
         "confidence": 0.4751,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99897,7 +99897,7 @@
         },
         "confidence": 0.8961,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.903Z",
+        "generatedAt": "2026-12-03T05:04:08.484Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100002,7 +100002,7 @@
         },
         "confidence": 0.8961,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100157,7 +100157,7 @@
         },
         "confidence": 0.4686,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.904Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100262,7 +100262,7 @@
         },
         "confidence": 0.4686,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100417,7 +100417,7 @@
         },
         "confidence": 0.4176,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.904Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100522,7 +100522,7 @@
         },
         "confidence": 0.4176,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.923Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100677,7 +100677,7 @@
         },
         "confidence": 0.6324,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.904Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100782,7 +100782,7 @@
         },
         "confidence": 0.6324,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100937,7 +100937,7 @@
         },
         "confidence": 0.6958,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.904Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101042,7 +101042,7 @@
         },
         "confidence": 0.6958,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.501Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101197,7 +101197,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.905Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101302,7 +101302,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101457,7 +101457,7 @@
         },
         "confidence": 0.4854,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101562,7 +101562,7 @@
         },
         "confidence": 0.4854,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101717,7 +101717,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.485Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101822,7 +101822,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101977,7 +101977,7 @@
         },
         "confidence": 0.4716,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102082,7 +102082,7 @@
         },
         "confidence": 0.4716,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102237,7 +102237,7 @@
         },
         "confidence": 0.5594,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102342,7 +102342,7 @@
         },
         "confidence": 0.5594,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102497,7 +102497,7 @@
         },
         "confidence": 0.6487,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102602,7 +102602,7 @@
         },
         "confidence": 0.6486,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102757,7 +102757,7 @@
         },
         "confidence": 0.4029,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102862,7 +102862,7 @@
         },
         "confidence": 0.4029,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103017,7 +103017,7 @@
         },
         "confidence": 0.649,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103122,7 +103122,7 @@
         },
         "confidence": 0.649,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103277,7 +103277,7 @@
         },
         "confidence": 0.5617,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103382,7 +103382,7 @@
         },
         "confidence": 0.5617,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103537,7 +103537,7 @@
         },
         "confidence": 0.6407,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103642,7 +103642,7 @@
         },
         "confidence": 0.6407,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103797,7 +103797,7 @@
         },
         "confidence": 0.7898,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103902,7 +103902,7 @@
         },
         "confidence": 0.7898,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104057,7 +104057,7 @@
         },
         "confidence": 0.4969,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104162,7 +104162,7 @@
         },
         "confidence": 0.4969,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.924Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104317,7 +104317,7 @@
         },
         "confidence": 0.5108,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104422,7 +104422,7 @@
         },
         "confidence": 0.5108,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104577,7 +104577,7 @@
         },
         "confidence": 0.7246,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104682,7 +104682,7 @@
         },
         "confidence": 0.7247,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104837,7 +104837,7 @@
         },
         "confidence": 0.5492,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104942,7 +104942,7 @@
         },
         "confidence": 0.5492,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105097,7 +105097,7 @@
         },
         "confidence": 0.9019,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105202,7 +105202,7 @@
         },
         "confidence": 0.9019,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105357,7 +105357,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.906Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105462,7 +105462,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105617,7 +105617,7 @@
         },
         "confidence": 0.5659,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105722,7 +105722,7 @@
         },
         "confidence": 0.5659,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.502Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105877,7 +105877,7 @@
         },
         "confidence": 0.6746,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105982,7 +105982,7 @@
         },
         "confidence": 0.6746,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106137,7 +106137,7 @@
         },
         "confidence": 0.5304,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106242,7 +106242,7 @@
         },
         "confidence": 0.5305,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106397,7 +106397,7 @@
         },
         "confidence": 0.4781,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106502,7 +106502,7 @@
         },
         "confidence": 0.4781,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106657,7 +106657,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106762,7 +106762,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106917,7 +106917,7 @@
         },
         "confidence": 0.5706,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.487Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107022,7 +107022,7 @@
         },
         "confidence": 0.5705,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107177,7 +107177,7 @@
         },
         "confidence": 0.391,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107282,7 +107282,7 @@
         },
         "confidence": 0.391,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107437,7 +107437,7 @@
         },
         "confidence": 0.807,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107542,7 +107542,7 @@
         },
         "confidence": 0.807,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107697,7 +107697,7 @@
         },
         "confidence": 0.4628,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107802,7 +107802,7 @@
         },
         "confidence": 0.4628,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107957,7 +107957,7 @@
         },
         "confidence": 0.6264,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108062,7 +108062,7 @@
         },
         "confidence": 0.6263,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.925Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108217,7 +108217,7 @@
         },
         "confidence": 0.6701,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108322,7 +108322,7 @@
         },
         "confidence": 0.67,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.926Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108477,7 +108477,7 @@
         },
         "confidence": 0.621,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108582,7 +108582,7 @@
         },
         "confidence": 0.621,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.926Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108737,7 +108737,7 @@
         },
         "confidence": 0.3695,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108842,7 +108842,7 @@
         },
         "confidence": 0.3695,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108997,7 +108997,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109102,7 +109102,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109257,7 +109257,7 @@
         },
         "confidence": 0.422,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109362,7 +109362,7 @@
         },
         "confidence": 0.422,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109517,7 +109517,7 @@
         },
         "confidence": 0.4845,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.907Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109622,7 +109622,7 @@
         },
         "confidence": 0.4845,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109777,7 +109777,7 @@
         },
         "confidence": 0.6456,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109882,7 +109882,7 @@
         },
         "confidence": 0.6456,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.503Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110037,7 +110037,7 @@
         },
         "confidence": 0.5774,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110142,7 +110142,7 @@
         },
         "confidence": 0.5774,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110297,7 +110297,7 @@
         },
         "confidence": 0.3699,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110402,7 +110402,7 @@
         },
         "confidence": 0.3699,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110557,7 +110557,7 @@
         },
         "confidence": 0.7887,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110662,7 +110662,7 @@
         },
         "confidence": 0.7887,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110817,7 +110817,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110922,7 +110922,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111077,7 +111077,7 @@
         },
         "confidence": 0.6637,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111182,7 +111182,7 @@
         },
         "confidence": 0.6637,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111337,7 +111337,7 @@
         },
         "confidence": 0.7069,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111442,7 +111442,7 @@
         },
         "confidence": 0.707,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111597,7 +111597,7 @@
         },
         "confidence": 0.6219,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111702,7 +111702,7 @@
         },
         "confidence": 0.6219,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111857,7 +111857,7 @@
         },
         "confidence": 0.5322,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111962,7 +111962,7 @@
         },
         "confidence": 0.5322,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112117,7 +112117,7 @@
         },
         "confidence": 0.7103,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112222,7 +112222,7 @@
         },
         "confidence": 0.7103,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.504Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112377,7 +112377,7 @@
         },
         "confidence": 0.7661,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.488Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112482,7 +112482,7 @@
         },
         "confidence": 0.7662,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112637,7 +112637,7 @@
         },
         "confidence": 0.5605,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112742,7 +112742,7 @@
         },
         "confidence": 0.5605,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112897,7 +112897,7 @@
         },
         "confidence": 0.7239,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113002,7 +113002,7 @@
         },
         "confidence": 0.7239,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113157,7 +113157,7 @@
         },
         "confidence": 0.6783,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.908Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113262,7 +113262,7 @@
         },
         "confidence": 0.6783,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.927Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113417,7 +113417,7 @@
         },
         "confidence": 0.9042,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113522,7 +113522,7 @@
         },
         "confidence": 0.9041,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113677,7 +113677,7 @@
         },
         "confidence": 0.4435,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113782,7 +113782,7 @@
         },
         "confidence": 0.4435,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113937,7 +113937,7 @@
         },
         "confidence": 0.4887,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114042,7 +114042,7 @@
         },
         "confidence": 0.4887,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114197,7 +114197,7 @@
         },
         "confidence": 0.8295,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114302,7 +114302,7 @@
         },
         "confidence": 0.8295,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114457,7 +114457,7 @@
         },
         "confidence": 0.4986,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114562,7 +114562,7 @@
         },
         "confidence": 0.4986,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114717,7 +114717,7 @@
         },
         "confidence": 0.4099,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114822,7 +114822,7 @@
         },
         "confidence": 0.4099,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114977,7 +114977,7 @@
         },
         "confidence": 0.5937,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115082,7 +115082,7 @@
         },
         "confidence": 0.5937,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115237,7 +115237,7 @@
         },
         "confidence": 0.6697,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115342,7 +115342,7 @@
         },
         "confidence": 0.6696,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115497,7 +115497,7 @@
         },
         "confidence": 0.4633,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115602,7 +115602,7 @@
         },
         "confidence": 0.4633,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115757,7 +115757,7 @@
         },
         "confidence": 0.5462,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115862,7 +115862,7 @@
         },
         "confidence": 0.5461,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116017,7 +116017,7 @@
         },
         "confidence": 0.5397,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116122,7 +116122,7 @@
         },
         "confidence": 0.5397,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116277,7 +116277,7 @@
         },
         "confidence": 0.7108,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116382,7 +116382,7 @@
         },
         "confidence": 0.7108,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116537,7 +116537,7 @@
         },
         "confidence": 0.5587,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116642,7 +116642,7 @@
         },
         "confidence": 0.5587,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116797,7 +116797,7 @@
         },
         "confidence": 0.44,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116902,7 +116902,7 @@
         },
         "confidence": 0.44,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117057,7 +117057,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.909Z",
+        "generatedAt": "2026-12-03T05:04:08.489Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117162,7 +117162,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117317,7 +117317,7 @@
         },
         "confidence": 0.8931,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117422,7 +117422,7 @@
         },
         "confidence": 0.8931,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117577,7 +117577,7 @@
         },
         "confidence": 0.5183,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117682,7 +117682,7 @@
         },
         "confidence": 0.5184,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.928Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117837,7 +117837,7 @@
         },
         "confidence": 0.6123,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117942,7 +117942,7 @@
         },
         "confidence": 0.6123,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.505Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118097,7 +118097,7 @@
         },
         "confidence": 0.8058,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118202,7 +118202,7 @@
         },
         "confidence": 0.8058,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118357,7 +118357,7 @@
         },
         "confidence": 0.5652,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118462,7 +118462,7 @@
         },
         "confidence": 0.5653,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118617,7 +118617,7 @@
         },
         "confidence": 0.6483,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118722,7 +118722,7 @@
         },
         "confidence": 0.6483,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118877,7 +118877,7 @@
         },
         "confidence": 0.5138,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118982,7 +118982,7 @@
         },
         "confidence": 0.5139,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119137,7 +119137,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119242,7 +119242,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119397,7 +119397,7 @@
         },
         "confidence": 0.5291,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.910Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119502,7 +119502,7 @@
         },
         "confidence": 0.5291,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119657,7 +119657,7 @@
         },
         "confidence": 0.4455,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119762,7 +119762,7 @@
         },
         "confidence": 0.4455,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119917,7 +119917,7 @@
         },
         "confidence": 0.3729,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120022,7 +120022,7 @@
         },
         "confidence": 0.3729,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120177,7 +120177,7 @@
         },
         "confidence": 0.5068,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120282,7 +120282,7 @@
         },
         "confidence": 0.5068,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120437,7 +120437,7 @@
         },
         "confidence": 0.4804,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120542,7 +120542,7 @@
         },
         "confidence": 0.4804,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120697,7 +120697,7 @@
         },
         "confidence": 0.6894,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120802,7 +120802,7 @@
         },
         "confidence": 0.6894,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120957,7 +120957,7 @@
         },
         "confidence": 0.6754,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.490Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121062,7 +121062,7 @@
         },
         "confidence": 0.6754,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121217,7 +121217,7 @@
         },
         "confidence": 0.6157,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121322,7 +121322,7 @@
         },
         "confidence": 0.6156,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121477,7 +121477,7 @@
         },
         "confidence": 0.5331,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121582,7 +121582,7 @@
         },
         "confidence": 0.5331,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121737,7 +121737,7 @@
         },
         "confidence": 0.7057,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121842,7 +121842,7 @@
         },
         "confidence": 0.7057,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121997,7 +121997,7 @@
         },
         "confidence": 0.5832,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.911Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122102,7 +122102,7 @@
         },
         "confidence": 0.5832,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.929Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122257,7 +122257,7 @@
         },
         "confidence": 0.3958,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122362,7 +122362,7 @@
         },
         "confidence": 0.3958,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122517,7 +122517,7 @@
         },
         "confidence": 0.658,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122622,7 +122622,7 @@
         },
         "confidence": 0.6579,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122777,7 +122777,7 @@
         },
         "confidence": 0.6713,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122882,7 +122882,7 @@
         },
         "confidence": 0.6712,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123037,7 +123037,7 @@
         },
         "confidence": 0.6886,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123142,7 +123142,7 @@
         },
         "confidence": 0.6887,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123297,7 +123297,7 @@
         },
         "confidence": 0.6072,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123402,7 +123402,7 @@
         },
         "confidence": 0.6073,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123557,7 +123557,7 @@
         },
         "confidence": 0.4745,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123662,7 +123662,7 @@
         },
         "confidence": 0.4745,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.506Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123817,7 +123817,7 @@
         },
         "confidence": 0.4647,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123922,7 +123922,7 @@
         },
         "confidence": 0.4647,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124077,7 +124077,7 @@
         },
         "confidence": 0.464,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124182,7 +124182,7 @@
         },
         "confidence": 0.464,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124337,7 +124337,7 @@
         },
         "confidence": 0.7114,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.491Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124442,7 +124442,7 @@
         },
         "confidence": 0.7114,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124597,7 +124597,7 @@
         },
         "confidence": 0.4499,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.912Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124702,7 +124702,7 @@
         },
         "confidence": 0.4499,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124857,7 +124857,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124962,7 +124962,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125117,7 +125117,7 @@
         },
         "confidence": 0.7033,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125222,7 +125222,7 @@
         },
         "confidence": 0.7033,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125377,7 +125377,7 @@
         },
         "confidence": 0.4797,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125482,7 +125482,7 @@
         },
         "confidence": 0.4797,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125637,7 +125637,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125742,7 +125742,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125897,7 +125897,7 @@
         },
         "confidence": 0.6404,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126002,7 +126002,7 @@
         },
         "confidence": 0.6404,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126157,7 +126157,7 @@
         },
         "confidence": 0.6456,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126262,7 +126262,7 @@
         },
         "confidence": 0.6457,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.930Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126417,7 +126417,7 @@
         },
         "confidence": 0.4041,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126522,7 +126522,7 @@
         },
         "confidence": 0.4041,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126677,7 +126677,7 @@
         },
         "confidence": 0.4531,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126782,7 +126782,7 @@
         },
         "confidence": 0.4531,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126937,7 +126937,7 @@
         },
         "confidence": 0.5837,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127042,7 +127042,7 @@
         },
         "confidence": 0.5837,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127197,7 +127197,7 @@
         },
         "confidence": 0.7906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127302,7 +127302,7 @@
         },
         "confidence": 0.7906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127457,7 +127457,7 @@
         },
         "confidence": 0.7269,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127562,7 +127562,7 @@
         },
         "confidence": 0.7269,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127717,7 +127717,7 @@
         },
         "confidence": 0.5574,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.492Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127822,7 +127822,7 @@
         },
         "confidence": 0.5574,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127977,7 +127977,7 @@
         },
         "confidence": 0.6174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.913Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128082,7 +128082,7 @@
         },
         "confidence": 0.6174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128237,7 +128237,7 @@
         },
         "confidence": 0.4127,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128342,7 +128342,7 @@
         },
         "confidence": 0.4127,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128497,7 +128497,7 @@
         },
         "confidence": 0.7435,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128602,7 +128602,7 @@
         },
         "confidence": 0.7435,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128757,7 +128757,7 @@
         },
         "confidence": 0.3959,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128862,7 +128862,7 @@
         },
         "confidence": 0.3959,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129017,7 +129017,7 @@
         },
         "confidence": 0.5662,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129122,7 +129122,7 @@
         },
         "confidence": 0.5662,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.507Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129277,7 +129277,7 @@
         },
         "confidence": 0.5598,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129382,7 +129382,7 @@
         },
         "confidence": 0.5598,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129537,7 +129537,7 @@
         },
         "confidence": 0.6164,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129642,7 +129642,7 @@
         },
         "confidence": 0.6164,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129797,7 +129797,7 @@
         },
         "confidence": 0.4299,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129902,7 +129902,7 @@
         },
         "confidence": 0.4299,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130057,7 +130057,7 @@
         },
         "confidence": 0.4375,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130162,7 +130162,7 @@
         },
         "confidence": 0.4375,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130317,7 +130317,7 @@
         },
         "confidence": 0.4362,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130422,7 +130422,7 @@
         },
         "confidence": 0.4362,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.931Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130577,7 +130577,7 @@
         },
         "confidence": 0.3948,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130682,7 +130682,7 @@
         },
         "confidence": 0.3948,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130837,7 +130837,7 @@
         },
         "confidence": 0.5249,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130942,7 +130942,7 @@
         },
         "confidence": 0.525,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131097,7 +131097,7 @@
         },
         "confidence": 0.4408,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131202,7 +131202,7 @@
         },
         "confidence": 0.4408,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131357,7 +131357,7 @@
         },
         "confidence": 0.7548,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131462,7 +131462,7 @@
         },
         "confidence": 0.7549,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131617,7 +131617,7 @@
         },
         "confidence": 0.7722,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.914Z",
+        "generatedAt": "2026-12-03T05:04:08.493Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131722,7 +131722,7 @@
         },
         "confidence": 0.7722,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131877,7 +131877,7 @@
         },
         "confidence": 0.4723,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131982,7 +131982,7 @@
         },
         "confidence": 0.4723,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132137,7 +132137,7 @@
         },
         "confidence": 0.5725,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132242,7 +132242,7 @@
         },
         "confidence": 0.5725,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132397,7 +132397,7 @@
         },
         "confidence": 0.785,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132502,7 +132502,7 @@
         },
         "confidence": 0.7849,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132657,7 +132657,7 @@
         },
         "confidence": 0.363,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132762,7 +132762,7 @@
         },
         "confidence": 0.363,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132917,7 +132917,7 @@
         },
         "confidence": 0.5143,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133022,7 +133022,7 @@
         },
         "confidence": 0.5144,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133177,7 +133177,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133282,7 +133282,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133437,7 +133437,7 @@
         },
         "confidence": 0.3999,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133542,7 +133542,7 @@
         },
         "confidence": 0.3999,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133697,7 +133697,7 @@
         },
         "confidence": 0.8397,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133802,7 +133802,7 @@
         },
         "confidence": 0.8397,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133957,7 +133957,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134062,7 +134062,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134217,7 +134217,7 @@
         },
         "confidence": 0.7025,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134322,7 +134322,7 @@
         },
         "confidence": 0.7025,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134477,7 +134477,7 @@
         },
         "confidence": 0.5305,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134582,7 +134582,7 @@
         },
         "confidence": 0.5304,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.932Z",
+        "generatedAt": "2026-12-03T05:04:08.508Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134737,7 +134737,7 @@
         },
         "confidence": 0.6867,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134842,7 +134842,7 @@
         },
         "confidence": 0.6867,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134997,7 +134997,7 @@
         },
         "confidence": 0.7896,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135102,7 +135102,7 @@
         },
         "confidence": 0.7895,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135257,7 +135257,7 @@
         },
         "confidence": 0.749,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.915Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135362,7 +135362,7 @@
         },
         "confidence": 0.749,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135517,7 +135517,7 @@
         },
         "confidence": 0.62,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135622,7 +135622,7 @@
         },
         "confidence": 0.62,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135777,7 +135777,7 @@
         },
         "confidence": 0.5374,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.494Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135882,7 +135882,7 @@
         },
         "confidence": 0.5374,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136037,7 +136037,7 @@
         },
         "confidence": 0.4631,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136142,7 +136142,7 @@
         },
         "confidence": 0.4631,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136297,7 +136297,7 @@
         },
         "confidence": 0.6299,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136402,7 +136402,7 @@
         },
         "confidence": 0.6299,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136557,7 +136557,7 @@
         },
         "confidence": 0.6002,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136662,7 +136662,7 @@
         },
         "confidence": 0.6003,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136817,7 +136817,7 @@
         },
         "confidence": 0.4898,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136922,7 +136922,7 @@
         },
         "confidence": 0.4898,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137077,7 +137077,7 @@
         },
         "confidence": 0.4161,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137182,7 +137182,7 @@
         },
         "confidence": 0.4161,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137337,7 +137337,7 @@
         },
         "confidence": 0.5161,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137442,7 +137442,7 @@
         },
         "confidence": 0.5161,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137597,7 +137597,7 @@
         },
         "confidence": 0.4472,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137702,7 +137702,7 @@
         },
         "confidence": 0.4472,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137857,7 +137857,7 @@
         },
         "confidence": 0.5248,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137962,7 +137962,7 @@
         },
         "confidence": 0.5248,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138117,7 +138117,7 @@
         },
         "confidence": 0.696,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138222,7 +138222,7 @@
         },
         "confidence": 0.696,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138377,7 +138377,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138482,7 +138482,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138637,7 +138637,7 @@
         },
         "confidence": 0.7534,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.916Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138742,7 +138742,7 @@
         },
         "confidence": 0.7534,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.933Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138897,7 +138897,7 @@
         },
         "confidence": 0.6006,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139002,7 +139002,7 @@
         },
         "confidence": 0.6006,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139157,7 +139157,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139262,7 +139262,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139417,7 +139417,7 @@
         },
         "confidence": 0.5152,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139522,7 +139522,7 @@
         },
         "confidence": 0.5152,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139677,7 +139677,7 @@
         },
         "confidence": 0.4178,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139782,7 +139782,7 @@
         },
         "confidence": 0.4178,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.509Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139937,7 +139937,7 @@
         },
         "confidence": 0.4555,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.495Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140042,7 +140042,7 @@
         },
         "confidence": 0.4555,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140197,7 +140197,7 @@
         },
         "confidence": 0.4837,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140302,7 +140302,7 @@
         },
         "confidence": 0.4837,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140457,7 +140457,7 @@
         },
         "confidence": 0.4833,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140562,7 +140562,7 @@
         },
         "confidence": 0.4833,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140717,7 +140717,7 @@
         },
         "confidence": 0.7685,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140822,7 +140822,7 @@
         },
         "confidence": 0.7684,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140977,7 +140977,7 @@
         },
         "confidence": 0.6525,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141082,7 +141082,7 @@
         },
         "confidence": 0.6525,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141237,7 +141237,7 @@
         },
         "confidence": 0.4735,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141342,7 +141342,7 @@
         },
         "confidence": 0.4735,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141497,7 +141497,7 @@
         },
         "confidence": 0.4335,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141602,7 +141602,7 @@
         },
         "confidence": 0.4335,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141757,7 +141757,7 @@
         },
         "confidence": 0.462,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141862,7 +141862,7 @@
         },
         "confidence": 0.462,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142017,7 +142017,7 @@
         },
         "confidence": 0.6517,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.917Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142122,7 +142122,7 @@
         },
         "confidence": 0.6517,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142277,7 +142277,7 @@
         },
         "confidence": 0.7823,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142382,7 +142382,7 @@
         },
         "confidence": 0.7823,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.934Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142537,7 +142537,7 @@
         },
         "confidence": 0.4494,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142642,7 +142642,7 @@
         },
         "confidence": 0.4494,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142797,7 +142797,7 @@
         },
         "confidence": 0.7002,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142902,7 +142902,7 @@
         },
         "confidence": 0.7002,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143057,7 +143057,7 @@
         },
         "confidence": 0.6666,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143162,7 +143162,7 @@
         },
         "confidence": 0.6666,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143317,7 +143317,7 @@
         },
         "confidence": 0.7415,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143422,7 +143422,7 @@
         },
         "confidence": 0.7414,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143577,7 +143577,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143682,7 +143682,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143837,7 +143837,7 @@
         },
         "confidence": 0.4832,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.496Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143942,7 +143942,7 @@
         },
         "confidence": 0.4832,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144097,7 +144097,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144202,7 +144202,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144357,7 +144357,7 @@
         },
         "confidence": 0.8794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144462,7 +144462,7 @@
         },
         "confidence": 0.8794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.510Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144617,7 +144617,7 @@
         },
         "confidence": 0.5642,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144722,7 +144722,7 @@
         },
         "confidence": 0.5642,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144877,7 +144877,7 @@
         },
         "confidence": 0.5214,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144982,7 +144982,7 @@
         },
         "confidence": 0.5213,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145137,7 +145137,7 @@
         },
         "confidence": 0.7234,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145242,7 +145242,7 @@
         },
         "confidence": 0.7235,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145397,7 +145397,7 @@
         },
         "confidence": 0.595,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.918Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145502,7 +145502,7 @@
         },
         "confidence": 0.595,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145657,7 +145657,7 @@
         },
         "confidence": 0.6861,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145762,7 +145762,7 @@
         },
         "confidence": 0.6861,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145917,7 +145917,7 @@
         },
         "confidence": 0.4009,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146022,7 +146022,7 @@
         },
         "confidence": 0.4009,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.935Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146177,7 +146177,7 @@
         },
         "confidence": 0.5762,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146282,7 +146282,7 @@
         },
         "confidence": 0.5762,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146437,7 +146437,7 @@
         },
         "confidence": 0.3488,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146542,7 +146542,7 @@
         },
         "confidence": 0.3488,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146697,7 +146697,7 @@
         },
         "confidence": 0.4502,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146802,7 +146802,7 @@
         },
         "confidence": 0.4502,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146957,7 +146957,7 @@
         },
         "confidence": 0.4132,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147062,7 +147062,7 @@
         },
         "confidence": 0.4132,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147217,7 +147217,7 @@
         },
         "confidence": 0.7871,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147322,7 +147322,7 @@
         },
         "confidence": 0.7871,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147477,7 +147477,7 @@
         },
         "confidence": 0.8704,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147582,7 +147582,7 @@
         },
         "confidence": 0.8704,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147737,7 +147737,7 @@
         },
         "confidence": 0.6794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.497Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147842,7 +147842,7 @@
         },
         "confidence": 0.6794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147997,7 +147997,7 @@
         },
         "confidence": 0.5168,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148102,7 +148102,7 @@
         },
         "confidence": 0.5168,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148257,7 +148257,7 @@
         },
         "confidence": 0.4383,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148362,7 +148362,7 @@
         },
         "confidence": 0.4383,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148517,7 +148517,7 @@
         },
         "confidence": 0.5994,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148622,7 +148622,7 @@
         },
         "confidence": 0.5994,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148777,7 +148777,7 @@
         },
         "confidence": 0.5183,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.919Z",
+        "generatedAt": "2026-12-03T05:04:08.498Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148882,7 +148882,7 @@
         },
         "confidence": 0.5184,
         "difficulty": "media",
-        "generatedAt": "2026-12-01T23:54:36.936Z",
+        "generatedAt": "2026-12-03T05:04:08.511Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148994,20 +148994,40 @@
         "abbreviation": "BAR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
       },
-      "points": 39,
-      "goalsDiff": 40,
+      "points": 42,
+      "goalsDiff": 41,
       "form": null,
-      "played": 14,
-      "wins": 13,
+      "played": 15,
+      "wins": 14,
       "draws": 0,
       "losses": 1,
-      "gf": 56,
-      "ga": 16,
+      "gf": 58,
+      "ga": 17,
       "home": null,
       "away": null
     },
     {
       "rank": 2,
+      "team": {
+        "id": 86,
+        "name": "Real Madrid",
+        "abbreviation": "RMA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+      },
+      "points": 36,
+      "goalsDiff": 25,
+      "form": null,
+      "played": 15,
+      "wins": 12,
+      "draws": 0,
+      "losses": 3,
+      "gf": 38,
+      "ga": 13,
+      "home": null,
+      "away": null
+    },
+    {
+      "rank": 3,
       "team": {
         "id": 1068,
         "name": "Atlético Madrid",
@@ -149015,34 +149035,14 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
       },
       "points": 34,
-      "goalsDiff": 17,
+      "goalsDiff": 16,
       "form": null,
-      "played": 14,
+      "played": 15,
       "wins": 11,
       "draws": 1,
-      "losses": 2,
-      "gf": 29,
-      "ga": 12,
-      "home": null,
-      "away": null
-    },
-    {
-      "rank": 3,
-      "team": {
-        "id": 86,
-        "name": "Real Madrid",
-        "abbreviation": "RMA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-      },
-      "points": 33,
-      "goalsDiff": 21,
-      "form": null,
-      "played": 14,
-      "wins": 11,
-      "draws": 0,
       "losses": 3,
-      "gf": 34,
-      "ga": 13,
+      "gf": 30,
+      "ga": 14,
       "home": null,
       "away": null
     },
@@ -149095,14 +149095,14 @@
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
       },
       "points": 22,
-      "goalsDiff": -2,
+      "goalsDiff": -6,
       "form": null,
-      "played": 14,
+      "played": 15,
       "wins": 7,
       "draws": 1,
-      "losses": 6,
+      "losses": 7,
       "gf": 25,
-      "ga": 27,
+      "ga": 31,
       "home": null,
       "away": null
     },
@@ -149886,6 +149886,293 @@
   },
   "news": [
     {
+      "id": 50668930,
+      "headline": "Simeone wonders 'what would happen' if Yamal could play for Atlético",
+      "description": "Diego Simeone said Lamine Yamal made the difference in Barcelona's 2-1 win at Camp Nou on Wednesday, with the coach arguing his Atlético Madrid team \"can't bring in those [kind of] players.\"",
+      "published": "2026-12-03T00:23:29Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50668930/simeone-wonders-yamal-atletico-madrid",
+      "images": [
+        {
+          "dataSourceIdentifier": "9ed5857374628",
+          "id": 50668966,
+          "type": "header",
+          "name": "Simeone sidelines Atleti Barca_261202 [1296x729]",
+          "caption": "Diego Simeone and Atleti lost to Barcelona in LaLiga on Wednesday to fall 8 points off the pace of the leaders.",
+          "alt": "Diego Simeone and Atleti lost to Barcelona in LaLiga on Wednesday to fall 8 points off the pace of the leaders.",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1203/r1754793_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+          "caption": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50668805,
+      "headline": "Yamal and Raphinha give Barcelona win over Atlético Madrid",
+      "description": "Raphinha and Lamine Yamal score in Barcelona's 2-1 win over Atlético Madrid in LaLiga.",
+      "published": "2026-12-02T23:46:53Z",
+      "link": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid",
+      "images": [
+        {
+          "name": "Yamal and Raphinha give Barcelona win over Atlético Madrid",
+          "caption": "Raphinha and Lamine Yamal score in Barcelona's 2-1 win over Atlético Madrid in LaLiga.",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE/dm_261202_COM_SOC_Highlight_Yamal_and_Raphinha_give_Barcelona_win_over_Atletico_Madrid_20261202_UK_IRE.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50668306,
+      "headline": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+      "description": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+      "published": "2026-12-02T23:08:45Z",
+      "link": "https://www.espn.com/video/clip/_/id/50668306/has-yamal-become-inevitable-barcelona-win-vs-atletico-madrid",
+      "images": [
+        {
+          "name": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+          "caption": "Has Yamal become 'inevitable' for Barcelona after win vs. Atlético Madrid?",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088/dm_261202_COM_SOC_Analysis_Has_Yamal_become_E280981088.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50668115,
+      "headline": "Barcelona downs Atlético Madrid 2-1 at home",
+      "description": "Barcelona downs Atlético Madrid 2-1 at home",
+      "published": "2026-12-02T23:28:29Z",
+      "link": "https://www.espn.com/video/clip/_/id/50668115/barcelona-downs-atletico-madrid-2-1-home",
+      "images": [
+        {
+          "name": "Barcelona downs Atlético Madrid 2-1 at home",
+          "caption": "Barcelona downs Atlético Madrid 2-1 at home",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/c890362c851f4d59b75cb1757d2365781108/c890362c851f4d59b75cb1757d2365781108.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50667705,
+      "headline": "Mourinho compares Bellingham suspension to prison",
+      "description": "Real Madrid head coach Jose Mourinho compared Jude Bellingham's suspension for their win over Real Sociedad to being \"in prison without being guilty\".",
+      "published": "2026-12-02T22:05:45Z",
+      "link": "https://www.espn.com/video/clip/_/id/50667705/mourinho-compares-bellingham-suspension-prison",
+      "images": [
+        {
+          "name": "Mourinho compares Bellingham suspension to prison",
+          "caption": "Real Madrid head coach Jose Mourinho compared Jude Bellingham's suspension for their win over Real Sociedad to being \"in prison without being guilty\".",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Mourinho_compares_Bellingham_suspension_to_prison/dm_261202_Mourinho_compares_Bellingham_suspension_to_prison.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50666437,
+      "headline": "Mourinho calls Madrid win 'fantastic' with Bellingham 'in prison'",
+      "description": "José Mourinho praised Real Madrid's \"fantastic\" 4-0 win at Real Sociedad on Wednesday, saying the victory was achieved without \"in prison\" Jude Bellingham as the star midfielder served a one-game ban.",
+      "published": "2026-12-02T21:40:50Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50666437/mourinho-real-madrid-win-bellingham",
+      "images": [
+        {
+          "dataSourceIdentifier": "ec31fdaf99516",
+          "id": 50667219,
+          "type": "header",
+          "name": "Mourinho sidelines vs Sociedad_261202 [1296x729]",
+          "caption": "Jose Mourinho looks on during Real Madrid's win over Real Sociedad in LaLiga on Wednesday.",
+          "alt": "Jose Mourinho looks on during Real Madrid's win over Real Sociedad in LaLiga on Wednesday.",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1202/r1754671_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Moreno: Güler is crucial to Real Madrid's long term future",
+          "caption": "The ESPN FC crew react to Real Madrid beating Real Sociedad 4-0 in LaLiga.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Moreno3A_GC3BCler_is_crucial_to_Real_MadridE28099s_long_term_future__GLOBAL_2026-12-02/dm_261202_COM_SOC_Analysis_Moreno3A_GC3BCler_is_crucial_to_Real_MadridE28099s_long_term_future__GLOBAL_2026-12-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50667329,
+      "headline": "Real Madrid hit four goals past Real Sociedad",
+      "description": "Second half goals from Camavinga, Rüdiger, Güler, and Vinícius Jr. secured a 0-4 win for Real Madrid against Real Sociedad.",
+      "published": "2026-12-02T21:28:21Z",
+      "link": "https://www.espn.com/video/clip/_/id/50667329/real-madrid-hit-four-goals-real-sociedad",
+      "images": [
+        {
+          "name": "Real Madrid hit four goals past Real Sociedad",
+          "caption": "Second half goals from Camavinga, Rüdiger, Güler, and Vinícius Jr. secured a 0-4 win for Real Madrid against Real Sociedad.",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY/dm_261202_COM_SOC_Highlight_Real_Madrid_hit_four_goals_past_Real_Sociedad_20261202_UK_Ire_ONLY.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50666790,
+      "headline": "Moreno: Güler is crucial to Real Madrid's long term future",
+      "description": "The ESPN FC crew react to Real Madrid beating Real Sociedad 4-0 in LaLiga.",
+      "published": "2026-12-02T20:30:58Z",
+      "link": "https://www.espn.com/video/clip/_/id/50666790/guler-crucial-real-madrid-long-term-future",
+      "images": [
+        {
+          "name": "Moreno: Güler is crucial to Real Madrid's long term future",
+          "caption": "The ESPN FC crew react to Real Madrid beating Real Sociedad 4-0 in LaLiga.",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_COM_SOC_Analysis_Moreno3A_GC3BCler_is_crucial_to_Real_MadridE28099s_long_term_future__GLOBAL_2026-12-02/dm_261202_COM_SOC_Analysis_Moreno3A_GC3BCler_is_crucial_to_Real_MadridE28099s_long_term_future__GLOBAL_2026-12-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50605136,
+      "headline": "Güler orchestrates four-goal second half in runaway Real Madrid win",
+      "description": "Real Madrid bounced back from Saturday's shock LaLiga defeat to Alaves with a thumping 4-0 win over Real Sociedad in San Sebastian on Wednesday.",
+      "published": "2026-12-02T20:23:34Z",
+      "link": "http://www.espn.com/soccer/report/_/gameId/401882698",
+      "images": [
+        {
+          "dataSourceIdentifier": "772ad28477f93",
+          "id": 50666613,
+          "type": "header",
+          "name": "Guler Madrid celeb_261202 [1296x729]",
+          "caption": "Real Madrid players celebrate after scoring a goal against Real Sociedad in LaLiga.",
+          "alt": "Real Madrid players celebrate after scoring a goal against Real Sociedad in LaLiga.",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1202/r1754616_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Mourinho compares Bellingham suspension to prison",
+          "caption": "Real Madrid head coach Jose Mourinho compared Jude Bellingham's suspension for their win over Real Sociedad to being \"in prison without being guilty\".",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Mourinho_compares_Bellingham_suspension_to_prison/dm_261202_Mourinho_compares_Bellingham_suspension_to_prison.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50666582,
+      "headline": "Real Sociedad vs. Real Madrid - Game Highlights",
+      "description": "Watch the Game Highlights from Real Sociedad vs. Real Madrid, 12/02/2026",
+      "published": "2026-12-02T20:00:40Z",
+      "link": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "images": [
+        {
+          "name": "Real Sociedad vs. Real Madrid - Game Highlights",
+          "caption": "Watch the Game Highlights from Real Sociedad vs. Real Madrid, 12/02/2026",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/e19adbef-4fef-4d3d-bb92-6d8ec622e37a/e19adbef-4fef-4d3d-bb92-6d8ec622e37a.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50664658,
+      "headline": "Jude Bellingham one-game ban for Real Madrid upheld, appeal rejected",
+      "description": "Real Madrid's appeal to have Jude Bellingham's one-game ban overturned ahead of the team's LaLiga game at Real Sociedad on Wednesday has been rejected by the Spanish football federation's appeals committee.",
+      "published": "2026-12-02T15:54:25Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves",
+      "images": [
+        {
+          "dataSourceIdentifier": "9ec5a91e17f8b",
+          "id": 50664546,
+          "type": "header",
+          "name": "Bellingham [1296x729]",
+          "credit": "Denis Doyle/Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1202/r1754502_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Jude Bellingham sent off for diving in Real Madrid's loss to Alavés",
+          "caption": "Real Madrid lose 2-1 against Deportivo Alavés in LaLiga as Jude Bellingham gets sent off late on.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_One-Play_Jude_Bellingham_sent_off_in_Real_Madrids_loss_to_Alaves_20261128/dm_261128_COM_SOC_One-Play_Jude_Bellingham_sent_off_in_Real_Madrids_loss_to_Alaves_20261128.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50661968,
+      "headline": "How Raphinha made Barcelona fans forget about Atlético Madrid's Julián Álvarez",
+      "description": "It's been three months since the transfer window closed, but Barcelona's failed attempt to sign Atlético Madrid's Julián Álvarez feels like ancient history.",
+      "published": "2026-12-02T15:21:32Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
+      "images": [
+        {
+          "dataSourceIdentifier": "1ff68363ebe54",
+          "id": 50662449,
+          "type": "header",
+          "name": "Barcelona's Raphinha and Atletico Madrid's Julian Alvarez [1296x729]",
+          "credit": "Jose Manuel Alvarez Rey/Getty Images / Angel Martinez/Getty Image",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1202/r1754394_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Raphinha scores hat trick in Barcelona's win",
+          "caption": "Raphinha scores hat trick in Barcelona's win",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/14dc5a5ff33242a08363f584dbaaceb7760/14dc5a5ff33242a08363f584dbaaceb7760.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50643074,
+      "headline": "January transfer window preview: What do Europe's big clubs need?",
+      "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+      "published": "2026-12-02T09:12:07Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+      "images": [
+        {
+          "dataSourceIdentifier": "17a731f916919",
+          "id": 50643464,
+          "type": "header",
+          "name": "Transfer window split Jan 2027 [1296x729]",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Do Arsenal need to sign a striker in January?",
+          "caption": "The Group Chat debate whether Arsenal need a new striker to boost their title ambitions.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Do_Arsenal_need_to_sign_a_striker_in_January_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Do_Arsenal_need_to_sign_a_striker_in_January_2026_11_30.jpg"
+        }
+      ]
+    },
+    {
       "id": 50656346,
       "headline": "Rodri's journey from university to the Ballon d'Or",
       "description": "Martin Ainstein retraces the footsteps of a young Rodri to find out why the Ballon d'Or winner's career almost ended before it even began.",
@@ -149899,6 +150186,35 @@
           "height": 324,
           "width": 576,
           "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr/dm_261201_Rodris_journey_from_university_to_the_Ballon_dOr.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50654284,
+      "headline": "Mourinho: Madrid want 'justice' for Bellingham over second yellow",
+      "description": "Real Madrid manager José Mourinho has called for \"justice\" to be done over Jude Bellingham's sending off.",
+      "published": "2026-12-02T17:46:18Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50654284/real-madrid-justice-bellingham-second-yellow-mourinho",
+      "images": [
+        {
+          "dataSourceIdentifier": "1185eb5b8fab7",
+          "id": 50625371,
+          "type": "header",
+          "name": "Jude Bellingham was sent off for a second yellow after a dive.  [1296x729]",
+          "caption": "Jude Bellingham was sent off for a second yellow after a dive.",
+          "alt": "Jude Bellingham dives to earn a second yellow card.",
+          "credit": "Photo by Denis Doyle/Getty Images.",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1128/r1752659_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Did José Mourinho get the lineup wrong for Real Madrid?",
+          "caption": "The ESPN FC crew discuss Real Madrid's 2-1 loss to Deportivo Alavés in LaLiga.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL.jpg"
         }
       ]
     },
@@ -149958,33 +150274,6 @@
       ]
     },
     {
-      "id": 50643074,
-      "headline": "January transfer window preview: What do Europe's big clubs need?",
-      "description": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-      "published": "2026-12-01T10:41:14Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "images": [
-        {
-          "dataSourceIdentifier": "17a731f916919",
-          "id": 50643464,
-          "type": "header",
-          "name": "Transfer window split Jan 2027 [1296x729]",
-          "credit": "Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Do Arsenal need to sign a striker in January?",
-          "caption": "The Group Chat debate whether Arsenal need a new striker to boost their title ambitions.",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_COM_SOC_ANALYSIS_Do_Arsenal_need_to_sign_a_striker_in_January_2026_11_30/dm_261130_COM_SOC_ANALYSIS_Do_Arsenal_need_to_sign_a_striker_in_January_2026_11_30.jpg"
-        }
-      ]
-    },
-    {
       "id": 50647744,
       "headline": "Espanyol vs. Getafe - Game Highlights",
       "description": "Watch the Game Highlights from Espanyol vs. Getafe, 12/01/2026",
@@ -150032,291 +150321,6 @@
           "height": 324,
           "width": 576,
           "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/a94f2d0a-7fc4-435a-a58e-0bd475bd1512/a94f2d0a-7fc4-435a-a58e-0bd475bd1512.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50634597,
-      "headline": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
-      "description": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coruña in LaLiga.",
-      "published": "2026-11-29T18:34:51Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
-      "images": [
-        {
-          "dataSourceIdentifier": "465fa5df4022f",
-          "id": 50634806,
-          "type": "header",
-          "name": "Raphinha celeb Barca_261129 [1296x729]",
-          "caption": "Raphinha celebrates after scoring one of his three goals against Deportivo in LaLiga.",
-          "alt": "Raphinha celebrates after scoring one of his three goals against Deportivo in LaLiga.",
-          "credit": "Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1129/r1753090_1296x729_16-9.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50634238,
-      "headline": "Moreno: Barcelona still make too many mistakes despite 5-1 win",
-      "description": "The ESPN FC crew discuss Barcelona's 5-1 win in LaLiga over Deportivo, which puts them six points ahead in LaLiga.",
-      "published": "2026-11-29T17:40:37Z",
-      "link": "https://www.espn.com/video/clip/_/id/50634238/barcelona-make-too-many-mistakes-5-1-win",
-      "images": [
-        {
-          "name": "Moreno: Barcelona still make too many mistakes despite 5-1 win",
-          "caption": "The ESPN FC crew discuss Barcelona's 5-1 win in LaLiga over Deportivo, which puts them six points ahead in LaLiga.",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_SOC_Analysis_MorenoA_Barcelona_still_make_too_many_mistakes_despite_5-1_win_20261129_GLOBAL/dm_261129_COM_SOC_Analysis_MorenoA_Barcelona_still_make_too_many_mistakes_despite_5-1_win_20261129_GLOBAL.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50634102,
-      "headline": "Raphinha scores hat trick in Barcelona's win",
-      "description": "Raphinha scores hat trick in Barcelona's win",
-      "published": "2026-11-29T17:41:02Z",
-      "link": "https://www.espn.com/video/clip/_/id/50634102/raphinha-scores-hat-trick-barcelona-win",
-      "images": [
-        {
-          "name": "Raphinha scores hat trick in Barcelona's win",
-          "caption": "Raphinha scores hat trick in Barcelona's win",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/14dc5a5ff33242a08363f584dbaaceb7760/14dc5a5ff33242a08363f584dbaaceb7760.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50634085,
-      "headline": "Deportivo La Coruña vs. Barcelona - Game Highlights",
-      "description": "Watch the Game Highlights from Deportivo La Coruña vs. Barcelona, 11/29/2026",
-      "published": "2026-11-29T17:22:46Z",
-      "link": "https://www.espn.com/video/clip/_/id/50634085/deportivo-la-coruna-vs-barcelona-game-highlights",
-      "images": [
-        {
-          "name": "Deportivo La Coruña vs. Barcelona - Game Highlights",
-          "caption": "Watch the Game Highlights from Deportivo La Coruña vs. Barcelona, 11/29/2026",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/eeff68b7-df66-40db-a18a-06595193c529/eeff68b7-df66-40db-a18a-06595193c529.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50605132,
-      "headline": "Raphinha hits hat trick as Barcelona breeze past Deportivo",
-      "description": "Raphinha scored a hat trick as Barcelona cruised to a 5-1 win at Deportivo to extend their 100% league run on the road this season and move five points clear at the top of LaLiga.",
-      "published": "2026-11-29T17:22:57Z",
-      "link": "http://www.espn.com/soccer/report/_/gameId/401882794",
-      "images": [
-        {
-          "dataSourceIdentifier": "2993b7fcf638d",
-          "id": 50633831,
-          "type": "header",
-          "name": "Barcelona [1296x729]",
-          "alt": "Barcelona players celebrate.",
-          "credit": "(Photo by Jose Manuel Alvarez Rey/Getty Images)",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1129/r1753020_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Raphinha scores hat trick in Barcelona's win",
-          "caption": "Raphinha scores hat trick in Barcelona's win",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/14dc5a5ff33242a08363f584dbaaceb7760/14dc5a5ff33242a08363f584dbaaceb7760.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50632688,
-      "headline": "Valencia vs. Osasuna - Game Highlights",
-      "description": "Watch the Game Highlights from Valencia vs. Osasuna, 11/30/2026",
-      "published": "2026-11-29T15:01:36Z",
-      "link": "https://www.espn.com/video/clip/_/id/50632688/valencia-vs-osasuna-game-highlights",
-      "images": [
-        {
-          "name": "Valencia vs. Osasuna - Game Highlights",
-          "caption": "Watch the Game Highlights from Valencia vs. Osasuna, 11/30/2026",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/9c7c3381-7054-44ec-a3ec-d485d4995f2b/9c7c3381-7054-44ec-a3ec-d485d4995f2b.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50632361,
-      "headline": "Iñaki and Nico Williams hit back at racist slurs with defiant message",
-      "description": "Athletic Bilbao players Iñaki and Nico Williams used social media to respond with defiance and pride to racist slurs made during their team's 4-3 win at Malaga in La Liga on Saturday.",
-      "published": "2026-11-29T14:13:18Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50632361/inaki-nico-williams-athletic-malaga",
-      "images": [
-        {
-          "dataSourceIdentifier": "49e03f178da8a",
-          "id": 50632326,
-          "type": "header",
-          "name": "Inaki Williams [1296x729]",
-          "caption": "Inaki Williams of Athletic Club looks on during the LaLiga EA Sports match between Athletic Club and Real Sociedad at Estadio San Mames in Bilbao, Spain, on November 1, 2026.",
-          "alt": "Inaki Williams of Athletic Club looks on during the LaLiga EA Sports match between Athletic Club and Real Sociedad at Estadio San Mames in Bilbao, Spain, on November 1, 2026.",
-          "credit": "(Photo by Cesar Ortiz Gonzalez/NurPhoto via Getty Images)",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1129/r1752920_1296x729_16-9.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50626435,
-      "headline": "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
-      "description": "José Mourinho urged journalists not to \"invent\" stories about Vinícius Júnior after he was whistled by fans.",
-      "published": "2026-11-29T02:13:22Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
-      "images": [
-        {
-          "dataSourceIdentifier": "102a05c1eb1c0",
-          "id": 50626488,
-          "type": "header",
-          "name": "Vinícius Júnior was whistled by fans after being taken off in Real Madrid's defeat.  [1296x729]",
-          "caption": "Vinícius Júnior was whistled by fans after being taken off in Real Madrid's defeat.",
-          "alt": "Vinícius Júnior is tangled in the net after missing a chance for Real Madrid.",
-          "credit": "Photo by Oscar Del Pozo/AFP via Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1128/r1752719_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Did José Mourinho get the lineup wrong for Real Madrid?",
-          "caption": "The ESPN FC crew discuss Real Madrid's 2-1 loss to Deportivo Alavés in LaLiga.",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50605125,
-      "headline": "Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak",
-      "description": "Jude Bellingham was sent off for diving late on as Real Madrid slumped to a shock 2-1 home defeat by Alavés at the Bernabeu.",
-      "published": "2026-11-28T22:13:03Z",
-      "link": "http://www.espn.com/soccer/report/_/gameId/401882789",
-      "images": [
-        {
-          "dataSourceIdentifier": "c67b20f118fb7",
-          "id": 50625554,
-          "type": "header",
-          "name": "Jude Bellingham [1296x729]",
-          "alt": "Jude Bellingham looks frustrated.",
-          "credit": "(Photo by Denis Doyle/Getty Images)",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1128/r1752670_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Did José Mourinho get the lineup wrong for Real Madrid?",
-          "caption": "The ESPN FC crew discuss Real Madrid's 2-1 loss to Deportivo Alavés in LaLiga.",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL/dm_261128_COM_SOC_Analysis_Did_Jose_Mourinho_get_the_lineup_wrong_for_Real_Madrid_20261128_GLOBAL.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50625519,
-      "headline": "Real Madrid vs. Alavés - Game Highlights",
-      "description": "Watch the Game Highlights from Real Madrid vs. Alavés, 11/29/2026",
-      "published": "2026-11-28T22:06:16Z",
-      "link": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
-      "images": [
-        {
-          "name": "Real Madrid vs. Alavés - Game Highlights",
-          "caption": "Watch the Game Highlights from Real Madrid vs. Alavés, 11/29/2026",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb/06fc6c1b-d72c-4ef6-b138-ada4bd26d5cb.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50619950,
-      "headline": "Transfer rumors, news: Real Madrid to sign Liverpool's Alexis Mac Allister?",
-      "description": "Liverpool and Argentina midfielder Alexis Mac Allister is reportedly linked to a move to Real Madrid. Transfer Talk has the latest.",
-      "published": "2026-11-28T20:25:23Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
-      "images": [
-        {
-          "dataSourceIdentifier": "637d304f0f677",
-          "id": 50624407,
-          "type": "header",
-          "name": "Alexis [1296x729]",
-          "credit": "(Photo by ANP via Getty Images)",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1128/r1752603_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Hislop: Next games a 'barometer' in Man United relegation battle",
-          "caption": "Shaka Hislop and Steve Nicol question whether Manchester United are at risk of relegation from the Premier League.",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA/dm_261126_COM_SOC_Analysis_Hislop_Next_games_a_barometer_in_Man_United_relegation_battle_20261126_GLOBA.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50605124,
-      "headline": "Atlético Madrid overcome Elche for ninth win in 10 La Liga games",
-      "description": "In-form Atlético Madrid overcame energetic Elche 3-2 for a ninth win in 10 LaLiga games.",
-      "published": "2026-11-28T20:04:37Z",
-      "link": "http://www.espn.com/soccer/report/_/gameId/401882793",
-      "images": [
-        {
-          "dataSourceIdentifier": "666adf57675c5",
-          "id": 50623949,
-          "type": "header",
-          "name": "Julian Alvarez celebrates scoring for Atlético Madrid.  [1296x729]",
-          "caption": "Julian Alvarez celebrates scoring for Atlético Madrid.",
-          "alt": "Julian Alvarez celebrates scoring for Atlético Madrid.",
-          "credit": "Photo by Mateo Villalba Sanchez/Getty Images.",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1128/r1752574_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Elche vs. Atletico Madrid - Game Highlights",
-          "caption": "Watch the Game Highlights from Elche vs. Atletico Madrid, 11/30/2026",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/92e93aea-ac05-4a0e-9dfc-d23f44c90a25/92e93aea-ac05-4a0e-9dfc-d23f44c90a25.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50623884,
-      "headline": "Elche vs. Atletico Madrid - Game Highlights",
-      "description": "Watch the Game Highlights from Elche vs. Atletico Madrid, 11/30/2026",
-      "published": "2026-11-28T19:34:22Z",
-      "link": "https://www.espn.com/video/clip/_/id/50623884/elche-vs-atletico-madrid-game-highlights",
-      "images": [
-        {
-          "name": "Elche vs. Atletico Madrid - Game Highlights",
-          "caption": "Watch the Game Highlights from Elche vs. Atletico Madrid, 11/30/2026",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/92e93aea-ac05-4a0e-9dfc-d23f44c90a25/92e93aea-ac05-4a0e-9dfc-d23f44c90a25.jpg"
         }
       ]
     }
@@ -159772,7 +159776,7 @@
     "experimentalAccuracy": 50,
     "officialTotal": 44,
     "experimentalTotal": 10,
-    "updatedAt": "2026-12-01T23:54:36.937Z",
+    "updatedAt": "2026-12-03T05:04:08.512Z",
     "note": "V3.1 permanece experimental hasta disponer de una muestra suficiente para comparar con V3.0."
   },
   "predictionBalanceV31": {
