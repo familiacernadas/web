@@ -4,7 +4,7 @@
     "seasonLabel": "2026/27",
     "source": "PrecioFantasy / fuentes Fantasy disponibles",
     "sourceShort": "PrecioFantasy",
-    "generatedAt": "2026-12-03T05:24:11.685Z",
+    "generatedAt": "2026-12-04T06:13:12.075Z",
     "status": "Sin datos Fantasy todavía: fuente pública sin estructura importable.",
     "schemaVersion": "1.0",
     "playersCount": 0
@@ -389,6 +389,10 @@
     },
     {
       "timestamp": "2026-12-03T05:24:11.685Z",
+      "players": []
+    },
+    {
+      "timestamp": "2026-12-04T06:13:12.075Z",
       "players": []
     }
   ],
