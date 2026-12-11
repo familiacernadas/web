@@ -5,7 +5,7 @@
     "league": "LaLiga",
     "seasonLabel": "2026/27",
     "source": "ESPN + API-Football",
-    "generatedAt": "2026-12-10T20:54:51.445Z",
+    "generatedAt": "2026-12-11T21:59:25.152Z",
     "requestsThisRun": 37,
     "primarySource": "ESPN",
     "secondarySource": "API-Football",
@@ -16,7 +16,7 @@
     "injuriesCount": 0,
     "newsCount": 20,
     "modelVersion": "3.0-oficial + 3.1-experimental",
-    "europeanMatchesCount": 28,
+    "europeanMatchesCount": 30,
     "predictionBalanceV31": {
       "total": 10,
       "correct": 5,
@@ -95111,7 +95111,7 @@
         },
         "confidence": 0.7891,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.406Z",
+        "generatedAt": "2026-12-11T21:59:25.097Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95216,7 +95216,7 @@
         },
         "confidence": 0.789,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.132Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95371,7 +95371,7 @@
         },
         "confidence": 0.5547,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.406Z",
+        "generatedAt": "2026-12-11T21:59:25.098Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95476,7 +95476,7 @@
         },
         "confidence": 0.5547,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.132Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95631,7 +95631,7 @@
         },
         "confidence": 0.424,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.406Z",
+        "generatedAt": "2026-12-11T21:59:25.099Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95736,7 +95736,7 @@
         },
         "confidence": 0.424,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.132Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -95836,6 +95836,1027 @@
             "fatigueLevel": "baja"
           }
         }
+      },
+      "details": {
+        "updatedAt": "2026-12-11T21:59:22.118Z",
+        "source": "ESPN",
+        "lineups": [],
+        "statistics": [
+          {
+            "teamId": 3751,
+            "teamName": "Elche",
+            "possession": 61.1,
+            "shotsTotal": null,
+            "shotsOnTarget": "2",
+            "corners": null,
+            "fouls": null,
+            "offsides": "1",
+            "yellowCards": "2",
+            "redCards": "0",
+            "goalkeeperSaves": "3",
+            "passes": null,
+            "accuratePasses": "428"
+          },
+          {
+            "teamId": 243,
+            "teamName": "Sevilla",
+            "possession": 38.9,
+            "shotsTotal": null,
+            "shotsOnTarget": "3",
+            "corners": null,
+            "fouls": null,
+            "offsides": "1",
+            "yellowCards": "1",
+            "redCards": "0",
+            "goalkeeperSaves": "2",
+            "passes": null,
+            "accuratePasses": "253"
+          }
+        ],
+        "players": [],
+        "events": [
+          {
+            "minute": null,
+            "extra": null,
+            "teamId": null,
+            "player": "Lineups are announced and players are warming up.",
+            "assist": null,
+            "type": null,
+            "detail": "Lineups are announced and players are warming up."
+          },
+          {
+            "minute": null,
+            "extra": null,
+            "teamId": null,
+            "player": "First Half begins.",
+            "assist": null,
+            "type": null,
+            "detail": "First Half begins."
+          },
+          {
+            "minute": "1'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Sevilla. Conceded by Buba Sangaré.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Sevilla. Conceded by Buba Sangaré."
+          },
+          {
+            "minute": "4'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Gabriel Suazo (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Gabriel Suazo (Sevilla)."
+          },
+          {
+            "minute": "4'",
+            "extra": null,
+            "teamId": null,
+            "player": "Tete Morente (Elche) wins a free kick on the right wing.",
+            "assist": null,
+            "type": null,
+            "detail": "Tete Morente (Elche) wins a free kick on the right wing."
+          },
+          {
+            "minute": "5'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Tete Morente (Elche) right footed shot from the centre of the box is too high. Assisted by Víctor Chust with a headed pass.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Tete Morente (Elche) right footed shot from the centre of the box is too high. Assisted by Víctor Chust with a headed pass."
+          },
+          {
+            "minute": "8'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Giorgi Kochorashvili (Sevilla) right footed shot from a difficult angle on the right is too high. Assisted by Lucas Stassin.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Giorgi Kochorashvili (Sevilla) right footed shot from a difficult angle on the right is too high. Assisted by Lucas Stassin."
+          },
+          {
+            "minute": "10'",
+            "extra": null,
+            "teamId": null,
+            "player": "Giorgi Kochorashvili (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Giorgi Kochorashvili (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "10'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Martim Neto (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Martim Neto (Elche)."
+          },
+          {
+            "minute": "11'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Juan Iglesias (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Juan Iglesias (Sevilla)."
+          },
+          {
+            "minute": "11'",
+            "extra": null,
+            "teamId": null,
+            "player": "Germán Valera (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Germán Valera (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "14'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt blocked. Germán Valera (Elche) left footed shot from the left side of the box is blocked. Assisted by Roy Revivo.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt blocked. Germán Valera (Elche) left footed shot from the left side of the box is blocked. Assisted by Roy Revivo."
+          },
+          {
+            "minute": "18'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Rubén Vargas (Sevilla) left footed shot from outside the box is high and wide to the left. Assisted by Kike Salas following a fast break.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Rubén Vargas (Sevilla) left footed shot from outside the box is high and wide to the left. Assisted by Kike Salas following a fast break."
+          },
+          {
+            "minute": "21'",
+            "extra": null,
+            "teamId": null,
+            "player": "Gabriel Suazo (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Gabriel Suazo (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "21'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Tete Morente (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Tete Morente (Elche)."
+          },
+          {
+            "minute": "23'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Rubén Vargas (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Rubén Vargas (Sevilla)."
+          },
+          {
+            "minute": "23'",
+            "extra": null,
+            "teamId": null,
+            "player": "Roy Revivo (Elche) wins a free kick on the left wing.",
+            "assist": null,
+            "type": null,
+            "detail": "Roy Revivo (Elche) wins a free kick on the left wing."
+          },
+          {
+            "minute": "24'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Giorgi Kochorashvili (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Giorgi Kochorashvili (Sevilla)."
+          },
+          {
+            "minute": "24'",
+            "extra": null,
+            "teamId": null,
+            "player": "Buba Sangaré (Elche) wins a free kick on the right wing.",
+            "assist": null,
+            "type": null,
+            "detail": "Buba Sangaré (Elche) wins a free kick on the right wing."
+          },
+          {
+            "minute": "25'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Rubén Vargas (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Rubén Vargas (Sevilla)."
+          },
+          {
+            "minute": "25'",
+            "extra": null,
+            "teamId": null,
+            "player": "Roy Revivo (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Roy Revivo (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "26'",
+            "extra": null,
+            "teamId": null,
+            "player": "Kike Salas (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Kike Salas (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "26'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Fer Niño (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Fer Niño (Elche)."
+          },
+          {
+            "minute": "29'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt saved. Tete Morente (Elche) right footed shot from the right side of the six yard box is saved in the bottom right corner by Odysseas Vlachodimos (Sevilla). Assisted by Gonzalo Villar.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt saved. Tete Morente (Elche) right footed shot from the right side of the six yard box is saved in the bottom right corner by Odysseas Vlachodimos (Sevilla). Assisted by Gonzalo Villar."
+          },
+          {
+            "minute": "29'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Elche. Conceded by Odysseas Vlachodimos.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Elche. Conceded by Odysseas Vlachodimos."
+          },
+          {
+            "minute": "30'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Germán Valera (Elche) left footed shot from outside the box is too high following a corner.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Germán Valera (Elche) left footed shot from outside the box is too high following a corner."
+          },
+          {
+            "minute": "31'",
+            "extra": null,
+            "teamId": null,
+            "player": "Juan Iglesias (Sevilla) wins a free kick on the right wing.",
+            "assist": null,
+            "type": null,
+            "detail": "Juan Iglesias (Sevilla) wins a free kick on the right wing."
+          },
+          {
+            "minute": "31'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Germán Valera (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Germán Valera (Elche)."
+          },
+          {
+            "minute": "33'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Lucien Agoumé (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Lucien Agoumé (Sevilla)."
+          },
+          {
+            "minute": "33'",
+            "extra": null,
+            "teamId": null,
+            "player": "Gonzalo Villar (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Gonzalo Villar (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "34'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt blocked. Germán Valera (Elche) left footed shot from the left side of the box is blocked. Assisted by Martim Neto.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt blocked. Germán Valera (Elche) left footed shot from the left side of the box is blocked. Assisted by Martim Neto."
+          },
+          {
+            "minute": "34'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Elche. Conceded by Andrés Castrín.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Elche. Conceded by Andrés Castrín."
+          },
+          {
+            "minute": "35'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt saved. Buba Sangaré (Elche) left footed shot from outside the box is saved in the top centre of the goal by Odysseas Vlachodimos (Sevilla). Assisted by Gonzalo Villar.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt saved. Buba Sangaré (Elche) left footed shot from outside the box is saved in the top centre of the goal by Odysseas Vlachodimos (Sevilla). Assisted by Gonzalo Villar."
+          },
+          {
+            "minute": "36'",
+            "extra": null,
+            "teamId": null,
+            "player": "Juan Iglesias (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Juan Iglesias (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "36'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Martim Neto (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Martim Neto (Elche)."
+          },
+          {
+            "minute": "38'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt saved. Lucas Stassin (Sevilla) right footed shot from the centre of the box is saved in the centre of the goal by Matías Dituro (Elche). Assisted by Rubén Vargas.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt saved. Lucas Stassin (Sevilla) right footed shot from the centre of the box is saved in the centre of the goal by Matías Dituro (Elche). Assisted by Rubén Vargas."
+          },
+          {
+            "minute": "38'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Gabriel Suazo (Sevilla) left footed shot from the centre of the box is just a bit too high.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Gabriel Suazo (Sevilla) left footed shot from the centre of the box is just a bit too high."
+          },
+          {
+            "minute": "39'",
+            "extra": null,
+            "teamId": null,
+            "player": "Lucas Stassin (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Lucas Stassin (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "39'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Marc Aguado (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Marc Aguado (Elche)."
+          },
+          {
+            "minute": "41'",
+            "extra": null,
+            "teamId": null,
+            "player": "Giorgi Kochorashvili (Sevilla) wins a free kick in the attacking half.",
+            "assist": null,
+            "type": null,
+            "detail": "Giorgi Kochorashvili (Sevilla) wins a free kick in the attacking half."
+          },
+          {
+            "minute": "41'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Gonzalo Villar (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Gonzalo Villar (Elche)."
+          },
+          {
+            "minute": "42'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Lucas Stassin (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Lucas Stassin (Sevilla)."
+          },
+          {
+            "minute": "41'",
+            "extra": null,
+            "teamId": null,
+            "player": "Marc Aguado (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Marc Aguado (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "42'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Gabriel Suazo (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Gabriel Suazo (Sevilla)."
+          },
+          {
+            "minute": "42'",
+            "extra": null,
+            "teamId": null,
+            "player": "Tete Morente (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Tete Morente (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "42'",
+            "extra": null,
+            "teamId": null,
+            "player": "Gabriel Suazo (Sevilla) is shown the yellow card for a bad foul.",
+            "assist": null,
+            "type": null,
+            "detail": "Gabriel Suazo (Sevilla) is shown the yellow card for a bad foul."
+          },
+          {
+            "minute": "44'",
+            "extra": null,
+            "teamId": null,
+            "player": "Lucas Stassin (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Lucas Stassin (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "44'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Víctor Chust (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Víctor Chust (Elche)."
+          },
+          {
+            "minute": "45'",
+            "extra": null,
+            "teamId": null,
+            "player": "Fourth official has announced 0 minutes of added time.",
+            "assist": null,
+            "type": null,
+            "detail": "Fourth official has announced 0 minutes of added time."
+          },
+          {
+            "minute": "45'+1'",
+            "extra": null,
+            "teamId": null,
+            "player": "First Half ends, Elche 0, Sevilla 0.",
+            "assist": null,
+            "type": null,
+            "detail": "First Half ends, Elche 0, Sevilla 0."
+          },
+          {
+            "minute": "45'",
+            "extra": null,
+            "teamId": null,
+            "player": "Second Half begins Elche 0, Sevilla 0.",
+            "assist": null,
+            "type": null,
+            "detail": "Second Half begins Elche 0, Sevilla 0."
+          },
+          {
+            "minute": "45'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Elche. Federico Redondo replaces Pedro Bigas.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Elche. Federico Redondo replaces Pedro Bigas."
+          },
+          {
+            "minute": "48'",
+            "extra": null,
+            "teamId": null,
+            "player": "Kike Salas (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Kike Salas (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "48'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Buba Sangaré (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Buba Sangaré (Elche)."
+          },
+          {
+            "minute": "49'",
+            "extra": null,
+            "teamId": null,
+            "player": "Rubén Vargas (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Rubén Vargas (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "49'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Roy Revivo (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Roy Revivo (Elche)."
+          },
+          {
+            "minute": "51'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Rubén Vargas (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Rubén Vargas (Sevilla)."
+          },
+          {
+            "minute": "51'",
+            "extra": null,
+            "teamId": null,
+            "player": "Roy Revivo (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Roy Revivo (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "53'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Juan Iglesias (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Juan Iglesias (Sevilla)."
+          },
+          {
+            "minute": "53'",
+            "extra": null,
+            "teamId": null,
+            "player": "Gonzalo Villar (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Gonzalo Villar (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "54'",
+            "extra": null,
+            "teamId": null,
+            "player": "Lucas Stassin (Sevilla) wins a free kick in the attacking half.",
+            "assist": null,
+            "type": null,
+            "detail": "Lucas Stassin (Sevilla) wins a free kick in the attacking half."
+          },
+          {
+            "minute": "54'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Marc Aguado (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Marc Aguado (Elche)."
+          },
+          {
+            "minute": "54'",
+            "extra": null,
+            "teamId": null,
+            "player": "Marc Aguado (Elche) is shown the yellow card for a bad foul.",
+            "assist": null,
+            "type": null,
+            "detail": "Marc Aguado (Elche) is shown the yellow card for a bad foul."
+          },
+          {
+            "minute": "56'",
+            "extra": null,
+            "teamId": null,
+            "player": "Offside, Sevilla. Lucas Stassin is caught offside.",
+            "assist": null,
+            "type": null,
+            "detail": "Offside, Sevilla. Lucas Stassin is caught offside."
+          },
+          {
+            "minute": "58'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Juan Iglesias (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Juan Iglesias (Sevilla)."
+          },
+          {
+            "minute": "58'",
+            "extra": null,
+            "teamId": null,
+            "player": "Germán Valera (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Germán Valera (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "58'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Elche. Javi Morcillo replaces Gonzalo Villar.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Elche. Javi Morcillo replaces Gonzalo Villar."
+          },
+          {
+            "minute": "61'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Sevilla. Isaac Romero replaces Lucas Stassin.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Sevilla. Isaac Romero replaces Lucas Stassin."
+          },
+          {
+            "minute": "62'",
+            "extra": null,
+            "teamId": null,
+            "player": "Isaac Romero (Sevilla) wins a free kick in the attacking half.",
+            "assist": null,
+            "type": null,
+            "detail": "Isaac Romero (Sevilla) wins a free kick in the attacking half."
+          },
+          {
+            "minute": "62'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Víctor Chust (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Víctor Chust (Elche)."
+          },
+          {
+            "minute": "63'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt blocked. Isaac Romero (Sevilla) left footed shot from outside the box is blocked. Assisted by Giorgi Kochorashvili.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt blocked. Isaac Romero (Sevilla) left footed shot from outside the box is blocked. Assisted by Giorgi Kochorashvili."
+          },
+          {
+            "minute": "65'",
+            "extra": null,
+            "teamId": null,
+            "player": "Isaac Romero (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Isaac Romero (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "65'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Federico Redondo (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Federico Redondo (Elche)."
+          },
+          {
+            "minute": "65'",
+            "extra": null,
+            "teamId": null,
+            "player": "Federico Redondo (Elche) is shown the yellow card for a bad foul.",
+            "assist": null,
+            "type": null,
+            "detail": "Federico Redondo (Elche) is shown the yellow card for a bad foul."
+          },
+          {
+            "minute": "66'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt saved. Giorgi Kochorashvili (Sevilla) right footed shot from outside the box is saved in the top centre of the goal by Matías Dituro (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt saved. Giorgi Kochorashvili (Sevilla) right footed shot from outside the box is saved in the top centre of the goal by Matías Dituro (Elche)."
+          },
+          {
+            "minute": "67'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Isaac Romero (Sevilla) left footed shot from the centre of the box is high and wide to the left. Assisted by Giorgi Kochorashvili with a through ball.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Isaac Romero (Sevilla) left footed shot from the centre of the box is high and wide to the left. Assisted by Giorgi Kochorashvili with a through ball."
+          },
+          {
+            "minute": "69'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt blocked. Buba Sangaré (Elche) right footed shot from the centre of the box is blocked.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt blocked. Buba Sangaré (Elche) right footed shot from the centre of the box is blocked."
+          },
+          {
+            "minute": "69'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Elche. Conceded by Andrés Castrín.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Elche. Conceded by Andrés Castrín."
+          },
+          {
+            "minute": "70'",
+            "extra": null,
+            "teamId": null,
+            "player": "Offside, Elche. Javi Morcillo is caught offside.",
+            "assist": null,
+            "type": null,
+            "detail": "Offside, Elche. Javi Morcillo is caught offside."
+          },
+          {
+            "minute": "70'",
+            "extra": null,
+            "teamId": null,
+            "player": "Lucien Agoumé (Sevilla) wins a free kick in the attacking half.",
+            "assist": null,
+            "type": null,
+            "detail": "Lucien Agoumé (Sevilla) wins a free kick in the attacking half."
+          },
+          {
+            "minute": "70'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Víctor Chust (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Víctor Chust (Elche)."
+          },
+          {
+            "minute": "72'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Sevilla. Jon Guridi replaces Giorgi Kochorashvili.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Sevilla. Jon Guridi replaces Giorgi Kochorashvili."
+          },
+          {
+            "minute": "73'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Sevilla. Chidera Ejuke replaces Rubén Vargas.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Sevilla. Chidera Ejuke replaces Rubén Vargas."
+          },
+          {
+            "minute": "73'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Elche. Abiel Osorio replaces Fer Niño.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Elche. Abiel Osorio replaces Fer Niño."
+          },
+          {
+            "minute": "73'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Elche. Josan replaces Buba Sangaré.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Elche. Josan replaces Buba Sangaré."
+          },
+          {
+            "minute": "76'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Abiel Osorio (Elche) left footed shot from the centre of the box is high and wide to the left. Assisted by Germán Valera with a cross.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Abiel Osorio (Elche) left footed shot from the centre of the box is high and wide to the left. Assisted by Germán Valera with a cross."
+          },
+          {
+            "minute": "78'",
+            "extra": null,
+            "teamId": null,
+            "player": "Félix Correia (Sevilla) wins a free kick on the left wing.",
+            "assist": null,
+            "type": null,
+            "detail": "Félix Correia (Sevilla) wins a free kick on the left wing."
+          },
+          {
+            "minute": "78'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Tete Morente (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Tete Morente (Elche)."
+          },
+          {
+            "minute": "79'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt saved. Jon Guridi (Sevilla) header from the centre of the box is saved in the top right corner by Matías Dituro (Elche). Assisted by Félix Correia with a cross.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt saved. Jon Guridi (Sevilla) header from the centre of the box is saved in the top right corner by Matías Dituro (Elche). Assisted by Félix Correia with a cross."
+          },
+          {
+            "minute": "80'",
+            "extra": null,
+            "teamId": null,
+            "player": "Handball by Isaac Romero (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Handball by Isaac Romero (Sevilla)."
+          },
+          {
+            "minute": "80'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Elche. Grady Diangana replaces Marc Aguado.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Elche. Grady Diangana replaces Marc Aguado."
+          },
+          {
+            "minute": "81'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Abiel Osorio (Elche) header from the centre of the box misses to the right. Assisted by Germán Valera with a cross.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Abiel Osorio (Elche) header from the centre of the box misses to the right. Assisted by Germán Valera with a cross."
+          },
+          {
+            "minute": "82'",
+            "extra": null,
+            "teamId": null,
+            "player": "Substitution, Sevilla. Peque Fernández replaces Félix Correia.",
+            "assist": null,
+            "type": null,
+            "detail": "Substitution, Sevilla. Peque Fernández replaces Félix Correia."
+          },
+          {
+            "minute": "83'",
+            "extra": null,
+            "teamId": null,
+            "player": "Kike Salas (Sevilla) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Kike Salas (Sevilla) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "83'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Grady Diangana (Elche).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Grady Diangana (Elche)."
+          },
+          {
+            "minute": "84'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Isaac Romero (Sevilla) left footed shot from the left side of the box misses to the right. Assisted by Gabriel Suazo with a cross.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Isaac Romero (Sevilla) left footed shot from the left side of the box misses to the right. Assisted by Gabriel Suazo with a cross."
+          },
+          {
+            "minute": "85'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt blocked. Roy Revivo (Elche) right footed shot from outside the box is blocked. Assisted by Grady Diangana.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt blocked. Roy Revivo (Elche) right footed shot from outside the box is blocked. Assisted by Grady Diangana."
+          },
+          {
+            "minute": "85'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Elche. Conceded by Andrés Castrín.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Elche. Conceded by Andrés Castrín."
+          },
+          {
+            "minute": "85'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Víctor Chust (Elche) right footed shot from the right side of the six yard box misses to the right. Assisted by Josan with a cross following a corner.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Víctor Chust (Elche) right footed shot from the right side of the six yard box misses to the right. Assisted by Josan with a cross following a corner."
+          },
+          {
+            "minute": "86'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Martim Neto (Elche) right footed shot from outside the box is high and wide to the right. Assisted by Tete Morente following a corner.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Martim Neto (Elche) right footed shot from outside the box is high and wide to the right. Assisted by Tete Morente following a corner."
+          },
+          {
+            "minute": "89'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Elche. Conceded by Andrés Castrín.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Elche. Conceded by Andrés Castrín."
+          },
+          {
+            "minute": "89'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt blocked. Víctor Chust (Elche) header from the centre of the box is blocked. Assisted by Josan with a cross.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt blocked. Víctor Chust (Elche) header from the centre of the box is blocked. Assisted by Josan with a cross."
+          },
+          {
+            "minute": "90'+1'",
+            "extra": null,
+            "teamId": null,
+            "player": "Fourth official has announced 3 minutes of added time.",
+            "assist": null,
+            "type": null,
+            "detail": "Fourth official has announced 3 minutes of added time."
+          },
+          {
+            "minute": "90'+1'",
+            "extra": null,
+            "teamId": null,
+            "player": "Attempt missed. Tete Morente (Elche) right footed shot from outside the box misses to the left. Assisted by Martim Neto.",
+            "assist": null,
+            "type": null,
+            "detail": "Attempt missed. Tete Morente (Elche) right footed shot from outside the box misses to the left. Assisted by Martim Neto."
+          },
+          {
+            "minute": "90'+2'",
+            "extra": null,
+            "teamId": null,
+            "player": "Foul by Chidera Ejuke (Sevilla).",
+            "assist": null,
+            "type": null,
+            "detail": "Foul by Chidera Ejuke (Sevilla)."
+          },
+          {
+            "minute": "90'+2'",
+            "extra": null,
+            "teamId": null,
+            "player": "Tete Morente (Elche) wins a free kick in the defensive half.",
+            "assist": null,
+            "type": null,
+            "detail": "Tete Morente (Elche) wins a free kick in the defensive half."
+          },
+          {
+            "minute": "90'+3'",
+            "extra": null,
+            "teamId": null,
+            "player": "Corner, Elche. Conceded by Juan Iglesias.",
+            "assist": null,
+            "type": null,
+            "detail": "Corner, Elche. Conceded by Juan Iglesias."
+          },
+          {
+            "minute": "90'+4'",
+            "extra": null,
+            "teamId": null,
+            "player": "Second Half ends, Elche 0, Sevilla 0.",
+            "assist": null,
+            "type": null,
+            "detail": "Second Half ends, Elche 0, Sevilla 0."
+          },
+          {
+            "minute": null,
+            "extra": null,
+            "teamId": null,
+            "player": "Match ends, Elche 0, Sevilla 0.",
+            "assist": null,
+            "type": null,
+            "detail": "Match ends, Elche 0, Sevilla 0."
+          }
+        ]
       }
     },
     {
@@ -95891,7 +96912,7 @@
         },
         "confidence": 0.6906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.406Z",
+        "generatedAt": "2026-12-11T21:59:25.099Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -95996,7 +97017,7 @@
         },
         "confidence": 0.6906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96151,7 +97172,7 @@
         },
         "confidence": 0.5469,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.406Z",
+        "generatedAt": "2026-12-11T21:59:25.099Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96256,7 +97277,7 @@
         },
         "confidence": 0.5469,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96411,7 +97432,7 @@
         },
         "confidence": 0.8855,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.407Z",
+        "generatedAt": "2026-12-11T21:59:25.100Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96516,7 +97537,7 @@
         },
         "confidence": 0.8856,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96671,7 +97692,7 @@
         },
         "confidence": 0.4461,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.407Z",
+        "generatedAt": "2026-12-11T21:59:25.100Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -96776,7 +97797,7 @@
         },
         "confidence": 0.4461,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -96931,7 +97952,7 @@
         },
         "confidence": 0.5499,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.100Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97036,7 +98057,7 @@
         },
         "confidence": 0.5498,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97191,7 +98212,7 @@
         },
         "confidence": 0.4849,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.101Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97296,7 +98317,7 @@
         },
         "confidence": 0.4849,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97451,7 +98472,7 @@
         },
         "confidence": 0.433,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.101Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97556,7 +98577,7 @@
         },
         "confidence": 0.433,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97711,7 +98732,7 @@
         },
         "confidence": 0.6956,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.101Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -97816,7 +98837,7 @@
         },
         "confidence": 0.6957,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -97971,7 +98992,7 @@
         },
         "confidence": 0.5332,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.101Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98076,7 +99097,7 @@
         },
         "confidence": 0.5332,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98231,7 +99252,7 @@
         },
         "confidence": 0.7174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.101Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98336,7 +99357,7 @@
         },
         "confidence": 0.7174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.133Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98491,7 +99512,7 @@
         },
         "confidence": 0.6308,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.102Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98596,7 +99617,7 @@
         },
         "confidence": 0.6308,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -98751,7 +99772,7 @@
         },
         "confidence": 0.412,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.102Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -98856,7 +99877,7 @@
         },
         "confidence": 0.412,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99011,7 +100032,7 @@
         },
         "confidence": 0.47,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.408Z",
+        "generatedAt": "2026-12-11T21:59:25.102Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99116,7 +100137,7 @@
         },
         "confidence": 0.47,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.430Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99271,7 +100292,7 @@
         },
         "confidence": 0.4414,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.409Z",
+        "generatedAt": "2026-12-11T21:59:25.102Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99376,7 +100397,7 @@
         },
         "confidence": 0.4414,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99531,7 +100552,7 @@
         },
         "confidence": 0.5201,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.409Z",
+        "generatedAt": "2026-12-11T21:59:25.103Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99636,7 +100657,7 @@
         },
         "confidence": 0.5202,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -99791,7 +100812,7 @@
         },
         "confidence": 0.4983,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.409Z",
+        "generatedAt": "2026-12-11T21:59:25.103Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -99896,7 +100917,7 @@
         },
         "confidence": 0.4983,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100051,7 +101072,7 @@
         },
         "confidence": 0.5666,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.409Z",
+        "generatedAt": "2026-12-11T21:59:25.103Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100156,7 +101177,7 @@
         },
         "confidence": 0.5666,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100311,7 +101332,7 @@
         },
         "confidence": 0.5724,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.103Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100416,7 +101437,7 @@
         },
         "confidence": 0.5724,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100571,7 +101592,7 @@
         },
         "confidence": 0.6816,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.103Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100676,7 +101697,7 @@
         },
         "confidence": 0.6816,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -100831,7 +101852,7 @@
         },
         "confidence": 0.8255,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.105Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -100936,7 +101957,7 @@
         },
         "confidence": 0.8255,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101091,7 +102112,7 @@
         },
         "confidence": 0.4317,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.105Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101196,7 +102217,7 @@
         },
         "confidence": 0.4317,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101351,7 +102372,7 @@
         },
         "confidence": 0.5626,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.105Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101456,7 +102477,7 @@
         },
         "confidence": 0.5626,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101611,7 +102632,7 @@
         },
         "confidence": 0.5055,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101716,7 +102737,7 @@
         },
         "confidence": 0.5055,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -101871,7 +102892,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -101976,7 +102997,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.134Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102131,7 +103152,7 @@
         },
         "confidence": 0.8181,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102236,7 +103257,7 @@
         },
         "confidence": 0.818,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102391,7 +103412,7 @@
         },
         "confidence": 0.546,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102496,7 +103517,7 @@
         },
         "confidence": 0.546,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102651,7 +103672,7 @@
         },
         "confidence": 0.512,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.410Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -102756,7 +103777,7 @@
         },
         "confidence": 0.512,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -102911,7 +103932,7 @@
         },
         "confidence": 0.5191,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.411Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103016,7 +104037,7 @@
         },
         "confidence": 0.5191,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103171,7 +104192,7 @@
         },
         "confidence": 0.5889,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.411Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103276,7 +104297,7 @@
         },
         "confidence": 0.5889,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103431,7 +104452,7 @@
         },
         "confidence": 0.5222,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.411Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103536,7 +104557,7 @@
         },
         "confidence": 0.5222,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103691,7 +104712,7 @@
         },
         "confidence": 0.4358,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.106Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -103796,7 +104817,7 @@
         },
         "confidence": 0.4358,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -103951,7 +104972,7 @@
         },
         "confidence": 0.4953,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104056,7 +105077,7 @@
         },
         "confidence": 0.4953,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.431Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104211,7 +105232,7 @@
         },
         "confidence": 0.5551,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104316,7 +105337,7 @@
         },
         "confidence": 0.5551,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104471,7 +105492,7 @@
         },
         "confidence": 0.7905,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104576,7 +105597,7 @@
         },
         "confidence": 0.7904,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104731,7 +105752,7 @@
         },
         "confidence": 0.8507,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -104836,7 +105857,7 @@
         },
         "confidence": 0.8506,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -104991,7 +106012,7 @@
         },
         "confidence": 0.8186,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105096,7 +106117,7 @@
         },
         "confidence": 0.8186,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105251,7 +106272,7 @@
         },
         "confidence": 0.4413,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105356,7 +106377,7 @@
         },
         "confidence": 0.4413,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.135Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105511,7 +106532,7 @@
         },
         "confidence": 0.4751,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105616,7 +106637,7 @@
         },
         "confidence": 0.4751,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -105771,7 +106792,7 @@
         },
         "confidence": 0.8961,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.412Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -105876,7 +106897,7 @@
         },
         "confidence": 0.8961,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106031,7 +107052,7 @@
         },
         "confidence": 0.4686,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.107Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106136,7 +107157,7 @@
         },
         "confidence": 0.4686,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106291,7 +107312,7 @@
         },
         "confidence": 0.4176,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106396,7 +107417,7 @@
         },
         "confidence": 0.4176,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106551,7 +107572,7 @@
         },
         "confidence": 0.6324,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106656,7 +107677,7 @@
         },
         "confidence": 0.6324,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -106811,7 +107832,7 @@
         },
         "confidence": 0.6958,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -106916,7 +107937,7 @@
         },
         "confidence": 0.6958,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107071,7 +108092,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107176,7 +108197,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107331,7 +108352,7 @@
         },
         "confidence": 0.4854,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107436,7 +108457,7 @@
         },
         "confidence": 0.4854,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107591,7 +108612,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.413Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107696,7 +108717,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -107851,7 +108872,7 @@
         },
         "confidence": 0.4716,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -107956,7 +108977,7 @@
         },
         "confidence": 0.4716,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.432Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108111,7 +109132,7 @@
         },
         "confidence": 0.5594,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.108Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108216,7 +109237,7 @@
         },
         "confidence": 0.5594,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108371,7 +109392,7 @@
         },
         "confidence": 0.6487,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108476,7 +109497,7 @@
         },
         "confidence": 0.6486,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108631,7 +109652,7 @@
         },
         "confidence": 0.4029,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108736,7 +109757,7 @@
         },
         "confidence": 0.4029,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -108891,7 +109912,7 @@
         },
         "confidence": 0.649,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -108996,7 +110017,7 @@
         },
         "confidence": 0.649,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.136Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109151,7 +110172,7 @@
         },
         "confidence": 0.5617,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109256,7 +110277,7 @@
         },
         "confidence": 0.5617,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109411,7 +110432,7 @@
         },
         "confidence": 0.6407,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109516,7 +110537,7 @@
         },
         "confidence": 0.6407,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109671,7 +110692,7 @@
         },
         "confidence": 0.7898,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -109776,7 +110797,7 @@
         },
         "confidence": 0.7898,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -109931,7 +110952,7 @@
         },
         "confidence": 0.4969,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.414Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110036,7 +111057,7 @@
         },
         "confidence": 0.4969,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110191,7 +111212,7 @@
         },
         "confidence": 0.5108,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110296,7 +111317,7 @@
         },
         "confidence": 0.5108,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110451,7 +111472,7 @@
         },
         "confidence": 0.7246,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110556,7 +111577,7 @@
         },
         "confidence": 0.7247,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110711,7 +111732,7 @@
         },
         "confidence": 0.5492,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.109Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -110816,7 +111837,7 @@
         },
         "confidence": 0.5492,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -110971,7 +111992,7 @@
         },
         "confidence": 0.9019,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.110Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111076,7 +112097,7 @@
         },
         "confidence": 0.9019,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111231,7 +112252,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.110Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111336,7 +112357,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111491,7 +112512,7 @@
         },
         "confidence": 0.5659,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.110Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111596,7 +112617,7 @@
         },
         "confidence": 0.5659,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.433Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -111751,7 +112772,7 @@
         },
         "confidence": 0.6746,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.110Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -111856,7 +112877,7 @@
         },
         "confidence": 0.6746,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112011,7 +113032,7 @@
         },
         "confidence": 0.5304,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.415Z",
+        "generatedAt": "2026-12-11T21:59:25.110Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112116,7 +113137,7 @@
         },
         "confidence": 0.5305,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112271,7 +113292,7 @@
         },
         "confidence": 0.4781,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.110Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112376,7 +113397,7 @@
         },
         "confidence": 0.4781,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.137Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112531,7 +113552,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.111Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112636,7 +113657,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -112791,7 +113812,7 @@
         },
         "confidence": 0.5706,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.111Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -112896,7 +113917,7 @@
         },
         "confidence": 0.5705,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113051,7 +114072,7 @@
         },
         "confidence": 0.391,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.111Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113156,7 +114177,7 @@
         },
         "confidence": 0.391,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113311,7 +114332,7 @@
         },
         "confidence": 0.807,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.112Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113416,7 +114437,7 @@
         },
         "confidence": 0.807,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113571,7 +114592,7 @@
         },
         "confidence": 0.4628,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.112Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113676,7 +114697,7 @@
         },
         "confidence": 0.4628,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -113831,7 +114852,7 @@
         },
         "confidence": 0.6264,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.112Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -113936,7 +114957,7 @@
         },
         "confidence": 0.6263,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114091,7 +115112,7 @@
         },
         "confidence": 0.6701,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.112Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114196,7 +115217,7 @@
         },
         "confidence": 0.67,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114351,7 +115372,7 @@
         },
         "confidence": 0.621,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.113Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114456,7 +115477,7 @@
         },
         "confidence": 0.621,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114611,7 +115632,7 @@
         },
         "confidence": 0.3695,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.416Z",
+        "generatedAt": "2026-12-11T21:59:25.113Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114716,7 +115737,7 @@
         },
         "confidence": 0.3695,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -114871,7 +115892,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.113Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -114976,7 +115997,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.434Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115131,7 +116152,7 @@
         },
         "confidence": 0.422,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.113Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115236,7 +116257,7 @@
         },
         "confidence": 0.422,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115391,7 +116412,7 @@
         },
         "confidence": 0.4845,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.113Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115496,7 +116517,7 @@
         },
         "confidence": 0.4845,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115651,7 +116672,7 @@
         },
         "confidence": 0.6456,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.114Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -115756,7 +116777,7 @@
         },
         "confidence": 0.6456,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.138Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -115911,7 +116932,7 @@
         },
         "confidence": 0.5774,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.114Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116016,7 +117037,7 @@
         },
         "confidence": 0.5774,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116171,7 +117192,7 @@
         },
         "confidence": 0.3699,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.114Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116276,7 +117297,7 @@
         },
         "confidence": 0.3699,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116431,7 +117452,7 @@
         },
         "confidence": 0.7887,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.114Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116536,7 +117557,7 @@
         },
         "confidence": 0.7887,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116691,7 +117712,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.114Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -116796,7 +117817,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -116951,7 +117972,7 @@
         },
         "confidence": 0.6637,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.417Z",
+        "generatedAt": "2026-12-11T21:59:25.114Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117056,7 +118077,7 @@
         },
         "confidence": 0.6637,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117211,7 +118232,7 @@
         },
         "confidence": 0.7069,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117316,7 +118337,7 @@
         },
         "confidence": 0.707,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117471,7 +118492,7 @@
         },
         "confidence": 0.6219,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117576,7 +118597,7 @@
         },
         "confidence": 0.6219,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117731,7 +118752,7 @@
         },
         "confidence": 0.5322,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -117836,7 +118857,7 @@
         },
         "confidence": 0.5322,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -117991,7 +119012,7 @@
         },
         "confidence": 0.7103,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118096,7 +119117,7 @@
         },
         "confidence": 0.7103,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118251,7 +119272,7 @@
         },
         "confidence": 0.7661,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118356,7 +119377,7 @@
         },
         "confidence": 0.7662,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118511,7 +119532,7 @@
         },
         "confidence": 0.5605,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118616,7 +119637,7 @@
         },
         "confidence": 0.5605,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.435Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -118771,7 +119792,7 @@
         },
         "confidence": 0.7239,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.418Z",
+        "generatedAt": "2026-12-11T21:59:25.115Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -118876,7 +119897,7 @@
         },
         "confidence": 0.7239,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.139Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119031,7 +120052,7 @@
         },
         "confidence": 0.6783,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.116Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119136,7 +120157,7 @@
         },
         "confidence": 0.6783,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119291,7 +120312,7 @@
         },
         "confidence": 0.9042,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.116Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119396,7 +120417,7 @@
         },
         "confidence": 0.9041,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119551,7 +120572,7 @@
         },
         "confidence": 0.4435,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.116Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119656,7 +120677,7 @@
         },
         "confidence": 0.4435,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -119811,7 +120832,7 @@
         },
         "confidence": 0.4887,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.116Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -119916,7 +120937,7 @@
         },
         "confidence": 0.4887,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120071,7 +121092,7 @@
         },
         "confidence": 0.8295,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.116Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120176,7 +121197,7 @@
         },
         "confidence": 0.8295,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120331,7 +121352,7 @@
         },
         "confidence": 0.4986,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.116Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120436,7 +121457,7 @@
         },
         "confidence": 0.4986,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120591,7 +121612,7 @@
         },
         "confidence": 0.4099,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120696,7 +121717,7 @@
         },
         "confidence": 0.4099,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -120851,7 +121872,7 @@
         },
         "confidence": 0.5937,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -120956,7 +121977,7 @@
         },
         "confidence": 0.5937,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121111,7 +122132,7 @@
         },
         "confidence": 0.6697,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121216,7 +122237,7 @@
         },
         "confidence": 0.6696,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121371,7 +122392,7 @@
         },
         "confidence": 0.4633,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.419Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121476,7 +122497,7 @@
         },
         "confidence": 0.4633,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121631,7 +122652,7 @@
         },
         "confidence": 0.5462,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121736,7 +122757,7 @@
         },
         "confidence": 0.5461,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -121891,7 +122912,7 @@
         },
         "confidence": 0.5397,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -121996,7 +123017,7 @@
         },
         "confidence": 0.5397,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122151,7 +123172,7 @@
         },
         "confidence": 0.7108,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122256,7 +123277,7 @@
         },
         "confidence": 0.7108,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.140Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122411,7 +123432,7 @@
         },
         "confidence": 0.5587,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122516,7 +123537,7 @@
         },
         "confidence": 0.5587,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122671,7 +123692,7 @@
         },
         "confidence": 0.44,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.117Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -122776,7 +123797,7 @@
         },
         "confidence": 0.44,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -122931,7 +123952,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123036,7 +124057,7 @@
         },
         "confidence": 0.6017,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.436Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123191,7 +124212,7 @@
         },
         "confidence": 0.8931,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123296,7 +124317,7 @@
         },
         "confidence": 0.8931,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123451,7 +124472,7 @@
         },
         "confidence": 0.5183,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123556,7 +124577,7 @@
         },
         "confidence": 0.5184,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123711,7 +124732,7 @@
         },
         "confidence": 0.6123,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -123816,7 +124837,7 @@
         },
         "confidence": 0.6123,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -123971,7 +124992,7 @@
         },
         "confidence": 0.8058,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.420Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124076,7 +125097,7 @@
         },
         "confidence": 0.8058,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124231,7 +125252,7 @@
         },
         "confidence": 0.5652,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124336,7 +125357,7 @@
         },
         "confidence": 0.5653,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124491,7 +125512,7 @@
         },
         "confidence": 0.6483,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124596,7 +125617,7 @@
         },
         "confidence": 0.6483,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -124751,7 +125772,7 @@
         },
         "confidence": 0.5138,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -124856,7 +125877,7 @@
         },
         "confidence": 0.5139,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125011,7 +126032,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.118Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125116,7 +126137,7 @@
         },
         "confidence": 0.4002,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125271,7 +126292,7 @@
         },
         "confidence": 0.5291,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125376,7 +126397,7 @@
         },
         "confidence": 0.5291,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.141Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125531,7 +126552,7 @@
         },
         "confidence": 0.4455,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125636,7 +126657,7 @@
         },
         "confidence": 0.4455,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -125791,7 +126812,7 @@
         },
         "confidence": 0.3729,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -125896,7 +126917,7 @@
         },
         "confidence": 0.3729,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126051,7 +127072,7 @@
         },
         "confidence": 0.5068,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126156,7 +127177,7 @@
         },
         "confidence": 0.5068,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126311,7 +127332,7 @@
         },
         "confidence": 0.4804,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126416,7 +127437,7 @@
         },
         "confidence": 0.4804,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126571,7 +127592,7 @@
         },
         "confidence": 0.6894,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126676,7 +127697,7 @@
         },
         "confidence": 0.6894,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -126831,7 +127852,7 @@
         },
         "confidence": 0.6754,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -126936,7 +127957,7 @@
         },
         "confidence": 0.6754,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127091,7 +128112,7 @@
         },
         "confidence": 0.6157,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127196,7 +128217,7 @@
         },
         "confidence": 0.6156,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.437Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127351,7 +128372,7 @@
         },
         "confidence": 0.5331,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127456,7 +128477,7 @@
         },
         "confidence": 0.5331,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127611,7 +128632,7 @@
         },
         "confidence": 0.7057,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.119Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127716,7 +128737,7 @@
         },
         "confidence": 0.7057,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -127871,7 +128892,7 @@
         },
         "confidence": 0.5832,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.421Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -127976,7 +128997,7 @@
         },
         "confidence": 0.5832,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128131,7 +129152,7 @@
         },
         "confidence": 0.3958,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128236,7 +129257,7 @@
         },
         "confidence": 0.3958,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.142Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128391,7 +129412,7 @@
         },
         "confidence": 0.658,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128496,7 +129517,7 @@
         },
         "confidence": 0.6579,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128651,7 +129672,7 @@
         },
         "confidence": 0.6713,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -128756,7 +129777,7 @@
         },
         "confidence": 0.6712,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -128911,7 +129932,7 @@
         },
         "confidence": 0.6886,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129016,7 +130037,7 @@
         },
         "confidence": 0.6887,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129171,7 +130192,7 @@
         },
         "confidence": 0.6072,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129276,7 +130297,7 @@
         },
         "confidence": 0.6073,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129431,7 +130452,7 @@
         },
         "confidence": 0.4745,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129536,7 +130557,7 @@
         },
         "confidence": 0.4745,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129691,7 +130712,7 @@
         },
         "confidence": 0.4647,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.120Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -129796,7 +130817,7 @@
         },
         "confidence": 0.4647,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -129951,7 +130972,7 @@
         },
         "confidence": 0.464,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130056,7 +131077,7 @@
         },
         "confidence": 0.464,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130211,7 +131232,7 @@
         },
         "confidence": 0.7114,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130316,7 +131337,7 @@
         },
         "confidence": 0.7114,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130471,7 +131492,7 @@
         },
         "confidence": 0.4499,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130576,7 +131597,7 @@
         },
         "confidence": 0.4499,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130731,7 +131752,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.422Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -130836,7 +131857,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -130991,7 +132012,7 @@
         },
         "confidence": 0.7033,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131096,7 +132117,7 @@
         },
         "confidence": 0.7033,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131251,7 +132272,7 @@
         },
         "confidence": 0.4797,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131356,7 +132377,7 @@
         },
         "confidence": 0.4797,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.438Z",
+        "generatedAt": "2026-12-11T21:59:25.143Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131511,7 +132532,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131616,7 +132637,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -131771,7 +132792,7 @@
         },
         "confidence": 0.6404,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -131876,7 +132897,7 @@
         },
         "confidence": 0.6404,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132031,7 +133052,7 @@
         },
         "confidence": 0.6456,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.121Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132136,7 +133157,7 @@
         },
         "confidence": 0.6457,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132291,7 +133312,7 @@
         },
         "confidence": 0.4041,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132396,7 +133417,7 @@
         },
         "confidence": 0.4041,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132551,7 +133572,7 @@
         },
         "confidence": 0.4531,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132656,7 +133677,7 @@
         },
         "confidence": 0.4531,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -132811,7 +133832,7 @@
         },
         "confidence": 0.5837,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -132916,7 +133937,7 @@
         },
         "confidence": 0.5837,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133071,7 +134092,7 @@
         },
         "confidence": 0.7906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133176,7 +134197,7 @@
         },
         "confidence": 0.7906,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133331,7 +134352,7 @@
         },
         "confidence": 0.7269,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133436,7 +134457,7 @@
         },
         "confidence": 0.7269,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133591,7 +134612,7 @@
         },
         "confidence": 0.5574,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133696,7 +134717,7 @@
         },
         "confidence": 0.5574,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -133851,7 +134872,7 @@
         },
         "confidence": 0.6174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -133956,7 +134977,7 @@
         },
         "confidence": 0.6174,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134111,7 +135132,7 @@
         },
         "confidence": 0.4127,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134216,7 +135237,7 @@
         },
         "confidence": 0.4127,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134371,7 +135392,7 @@
         },
         "confidence": 0.7435,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134476,7 +135497,7 @@
         },
         "confidence": 0.7435,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.144Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134631,7 +135652,7 @@
         },
         "confidence": 0.3959,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.423Z",
+        "generatedAt": "2026-12-11T21:59:25.122Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134736,7 +135757,7 @@
         },
         "confidence": 0.3959,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -134891,7 +135912,7 @@
         },
         "confidence": 0.5662,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -134996,7 +136017,7 @@
         },
         "confidence": 0.5662,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135151,7 +136172,7 @@
         },
         "confidence": 0.5598,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135256,7 +136277,7 @@
         },
         "confidence": 0.5598,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135411,7 +136432,7 @@
         },
         "confidence": 0.6164,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135516,7 +136537,7 @@
         },
         "confidence": 0.6164,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.439Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135671,7 +136692,7 @@
         },
         "confidence": 0.4299,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -135776,7 +136797,7 @@
         },
         "confidence": 0.4299,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -135931,7 +136952,7 @@
         },
         "confidence": 0.4375,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136036,7 +137057,7 @@
         },
         "confidence": 0.4375,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136191,7 +137212,7 @@
         },
         "confidence": 0.4362,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136296,7 +137317,7 @@
         },
         "confidence": 0.4362,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136451,7 +137472,7 @@
         },
         "confidence": 0.3948,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136556,7 +137577,7 @@
         },
         "confidence": 0.3948,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136711,7 +137732,7 @@
         },
         "confidence": 0.5249,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -136816,7 +137837,7 @@
         },
         "confidence": 0.525,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -136971,7 +137992,7 @@
         },
         "confidence": 0.4408,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.123Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137076,7 +138097,7 @@
         },
         "confidence": 0.4408,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.145Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137231,7 +138252,7 @@
         },
         "confidence": 0.7548,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137336,7 +138357,7 @@
         },
         "confidence": 0.7549,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137491,7 +138512,7 @@
         },
         "confidence": 0.7722,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137596,7 +138617,7 @@
         },
         "confidence": 0.7722,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -137751,7 +138772,7 @@
         },
         "confidence": 0.4723,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -137856,7 +138877,7 @@
         },
         "confidence": 0.4723,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138011,7 +139032,7 @@
         },
         "confidence": 0.5725,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138116,7 +139137,7 @@
         },
         "confidence": 0.5725,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138271,7 +139292,7 @@
         },
         "confidence": 0.785,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138376,7 +139397,7 @@
         },
         "confidence": 0.7849,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.440Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138531,7 +139552,7 @@
         },
         "confidence": 0.363,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138636,7 +139657,7 @@
         },
         "confidence": 0.363,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -138791,7 +139812,7 @@
         },
         "confidence": 0.5143,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.424Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -138896,7 +139917,7 @@
         },
         "confidence": 0.5144,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139051,7 +140072,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139156,7 +140177,7 @@
         },
         "confidence": 0.3726,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139311,7 +140332,7 @@
         },
         "confidence": 0.3999,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139416,7 +140437,7 @@
         },
         "confidence": 0.3999,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139571,7 +140592,7 @@
         },
         "confidence": 0.8397,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.124Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139676,7 +140697,7 @@
         },
         "confidence": 0.8397,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.146Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -139831,7 +140852,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -139936,7 +140957,7 @@
         },
         "confidence": 0.3936,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140091,7 +141112,7 @@
         },
         "confidence": 0.7025,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140196,7 +141217,7 @@
         },
         "confidence": 0.7025,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140351,7 +141372,7 @@
         },
         "confidence": 0.5305,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140456,7 +141477,7 @@
         },
         "confidence": 0.5304,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140611,7 +141632,7 @@
         },
         "confidence": 0.6867,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140716,7 +141737,7 @@
         },
         "confidence": 0.6867,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -140871,7 +141892,7 @@
         },
         "confidence": 0.7896,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -140976,7 +141997,7 @@
         },
         "confidence": 0.7895,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141131,7 +142152,7 @@
         },
         "confidence": 0.749,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141236,7 +142257,7 @@
         },
         "confidence": 0.749,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141391,7 +142412,7 @@
         },
         "confidence": 0.62,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141496,7 +142517,7 @@
         },
         "confidence": 0.62,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141651,7 +142672,7 @@
         },
         "confidence": 0.5374,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -141756,7 +142777,7 @@
         },
         "confidence": 0.5374,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -141911,7 +142932,7 @@
         },
         "confidence": 0.4631,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.125Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142016,7 +143037,7 @@
         },
         "confidence": 0.4631,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142171,7 +143192,7 @@
         },
         "confidence": 0.6299,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142276,7 +143297,7 @@
         },
         "confidence": 0.6299,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.441Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142431,7 +143452,7 @@
         },
         "confidence": 0.6002,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142536,7 +143557,7 @@
         },
         "confidence": 0.6003,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.147Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142691,7 +143712,7 @@
         },
         "confidence": 0.4898,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -142796,7 +143817,7 @@
         },
         "confidence": 0.4898,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -142951,7 +143972,7 @@
         },
         "confidence": 0.4161,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.425Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143056,7 +144077,7 @@
         },
         "confidence": 0.4161,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143211,7 +144232,7 @@
         },
         "confidence": 0.5161,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143316,7 +144337,7 @@
         },
         "confidence": 0.5161,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143471,7 +144492,7 @@
         },
         "confidence": 0.4472,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143576,7 +144597,7 @@
         },
         "confidence": 0.4472,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143731,7 +144752,7 @@
         },
         "confidence": 0.5248,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -143836,7 +144857,7 @@
         },
         "confidence": 0.5248,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -143991,7 +145012,7 @@
         },
         "confidence": 0.696,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144096,7 +145117,7 @@
         },
         "confidence": 0.696,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144251,7 +145272,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144356,7 +145377,7 @@
         },
         "confidence": 0.4203,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144511,7 +145532,7 @@
         },
         "confidence": 0.7534,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.126Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144616,7 +145637,7 @@
         },
         "confidence": 0.7534,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -144771,7 +145792,7 @@
         },
         "confidence": 0.6006,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -144876,7 +145897,7 @@
         },
         "confidence": 0.6006,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145031,7 +146052,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145136,7 +146157,7 @@
         },
         "confidence": 0.4292,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145291,7 +146312,7 @@
         },
         "confidence": 0.5152,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145396,7 +146417,7 @@
         },
         "confidence": 0.5152,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.148Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145551,7 +146572,7 @@
         },
         "confidence": 0.4178,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145656,7 +146677,7 @@
         },
         "confidence": 0.4178,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -145811,7 +146832,7 @@
         },
         "confidence": 0.4555,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -145916,7 +146937,7 @@
         },
         "confidence": 0.4555,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.442Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146071,7 +147092,7 @@
         },
         "confidence": 0.4837,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146176,7 +147197,7 @@
         },
         "confidence": 0.4837,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146331,7 +147352,7 @@
         },
         "confidence": 0.4833,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.426Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146436,7 +147457,7 @@
         },
         "confidence": 0.4833,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146591,7 +147612,7 @@
         },
         "confidence": 0.7685,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146696,7 +147717,7 @@
         },
         "confidence": 0.7684,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -146851,7 +147872,7 @@
         },
         "confidence": 0.6525,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.127Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -146956,7 +147977,7 @@
         },
         "confidence": 0.6525,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147111,7 +148132,7 @@
         },
         "confidence": 0.4735,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147216,7 +148237,7 @@
         },
         "confidence": 0.4735,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147371,7 +148392,7 @@
         },
         "confidence": 0.4335,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147476,7 +148497,7 @@
         },
         "confidence": 0.4335,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147631,7 +148652,7 @@
         },
         "confidence": 0.462,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147736,7 +148757,7 @@
         },
         "confidence": 0.462,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -147891,7 +148912,7 @@
         },
         "confidence": 0.6517,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -147996,7 +149017,7 @@
         },
         "confidence": 0.6517,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148151,7 +149172,7 @@
         },
         "confidence": 0.7823,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148256,7 +149277,7 @@
         },
         "confidence": 0.7823,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.149Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148411,7 +149432,7 @@
         },
         "confidence": 0.4494,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148516,7 +149537,7 @@
         },
         "confidence": 0.4494,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148671,7 +149692,7 @@
         },
         "confidence": 0.7002,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -148776,7 +149797,7 @@
         },
         "confidence": 0.7002,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -148931,7 +149952,7 @@
         },
         "confidence": 0.6666,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -149036,7 +150057,7 @@
         },
         "confidence": 0.6666,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -149191,7 +150212,7 @@
         },
         "confidence": 0.7415,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.128Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -149296,7 +150317,7 @@
         },
         "confidence": 0.7414,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -149451,7 +150472,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.129Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -149556,7 +150577,7 @@
         },
         "confidence": 0.675,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -149711,7 +150732,7 @@
         },
         "confidence": 0.4832,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.427Z",
+        "generatedAt": "2026-12-11T21:59:25.129Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -149816,7 +150837,7 @@
         },
         "confidence": 0.4832,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.443Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -149971,7 +150992,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.129Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -150076,7 +151097,7 @@
         },
         "confidence": 0.5846,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -150231,7 +151252,7 @@
         },
         "confidence": 0.8794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.129Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -150336,7 +151357,7 @@
         },
         "confidence": 0.8794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -150491,7 +151512,7 @@
         },
         "confidence": 0.5642,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.129Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -150596,7 +151617,7 @@
         },
         "confidence": 0.5642,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -150751,7 +151772,7 @@
         },
         "confidence": 0.5214,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.130Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -150856,7 +151877,7 @@
         },
         "confidence": 0.5213,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.150Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -151011,7 +152032,7 @@
         },
         "confidence": 0.7234,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.130Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -151116,7 +152137,7 @@
         },
         "confidence": 0.7235,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -151271,7 +152292,7 @@
         },
         "confidence": 0.595,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.130Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -151376,7 +152397,7 @@
         },
         "confidence": 0.595,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -151531,7 +152552,7 @@
         },
         "confidence": 0.6861,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.130Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -151636,7 +152657,7 @@
         },
         "confidence": 0.6861,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -151791,7 +152812,7 @@
         },
         "confidence": 0.4009,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -151896,7 +152917,7 @@
         },
         "confidence": 0.4009,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -152051,7 +153072,7 @@
         },
         "confidence": 0.5762,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -152156,7 +153177,7 @@
         },
         "confidence": 0.5762,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -152311,7 +153332,7 @@
         },
         "confidence": 0.3488,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -152416,7 +153437,7 @@
         },
         "confidence": 0.3488,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -152571,7 +153592,7 @@
         },
         "confidence": 0.4502,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -152676,7 +153697,7 @@
         },
         "confidence": 0.4502,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -152831,7 +153852,7 @@
         },
         "confidence": 0.4132,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -152936,7 +153957,7 @@
         },
         "confidence": 0.4132,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -153091,7 +154112,7 @@
         },
         "confidence": 0.7871,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.428Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -153196,7 +154217,7 @@
         },
         "confidence": 0.7871,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -153351,7 +154372,7 @@
         },
         "confidence": 0.8704,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.429Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -153456,7 +154477,7 @@
         },
         "confidence": 0.8704,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.444Z",
+        "generatedAt": "2026-12-11T21:59:25.151Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -153611,7 +154632,7 @@
         },
         "confidence": 0.6794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.429Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -153716,7 +154737,7 @@
         },
         "confidence": 0.6794,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.445Z",
+        "generatedAt": "2026-12-11T21:59:25.152Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -153871,7 +154892,7 @@
         },
         "confidence": 0.5168,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.429Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -153976,7 +154997,7 @@
         },
         "confidence": 0.5168,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.445Z",
+        "generatedAt": "2026-12-11T21:59:25.152Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -154131,7 +155152,7 @@
         },
         "confidence": 0.4383,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.429Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -154236,7 +155257,7 @@
         },
         "confidence": 0.4383,
         "difficulty": "difícil",
-        "generatedAt": "2026-12-10T20:54:51.445Z",
+        "generatedAt": "2026-12-11T21:59:25.152Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -154391,7 +155412,7 @@
         },
         "confidence": 0.5994,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.429Z",
+        "generatedAt": "2026-12-11T21:59:25.131Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -154496,7 +155517,7 @@
         },
         "confidence": 0.5994,
         "difficulty": "fácil",
-        "generatedAt": "2026-12-10T20:54:51.445Z",
+        "generatedAt": "2026-12-11T21:59:25.152Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -154651,7 +155672,7 @@
         },
         "confidence": 0.5183,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.429Z",
+        "generatedAt": "2026-12-11T21:59:25.132Z",
         "lockedAt": null,
         "model": {
           "version": "3.0-official",
@@ -154756,7 +155777,7 @@
         },
         "confidence": 0.5184,
         "difficulty": "media",
-        "generatedAt": "2026-12-10T20:54:51.445Z",
+        "generatedAt": "2026-12-11T21:59:25.152Z",
         "lockedAt": null,
         "model": {
           "version": "3.1-experimental",
@@ -155760,6 +156781,107 @@
   },
   "news": [
     {
+      "id": 50750245,
+      "headline": "Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli",
+      "description": "Arsenal will reportedly look to Spain to try to boost their attack by signing Real Betis winger Abde Ezzalzouli. Transfer Talk has the latest.",
+      "published": "2026-12-11T20:42:32Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
+      "images": [
+        {
+          "dataSourceIdentifier": "08d490132d20b",
+          "id": 50754435,
+          "type": "header",
+          "name": "Ezzalzouli [1296x729]",
+          "credit": "(Photo by Manu Reino/PS Images/MB Media/Getty Images)",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1211/r1758783_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Burley criticizes Arsenal tactics for marking Mbappé with one player",
+          "caption": "Craig Burley describes Arsenal's tactics against Real Madrid as \"bonkers\" for giving Kylian Mbappé space to run.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Burley_criticises_Arsenal_tactics_for_marking_Mbappe_with_one_player/dm_261209_Burley_criticises_Arsenal_tactics_for_marking_Mbappe_with_one_player.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50751724,
+      "headline": "Hansi Flick suggests Barcelona leaning towards no January signings",
+      "description": "Hansi Flick says Barcelona are leaning away from making January signings despite calls for them to strengthen in defence.",
+      "published": "2026-12-11T14:54:54Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50751724/flick-barcelona-january-signings",
+      "images": [
+        {
+          "dataSourceIdentifier": "a7ada59c8218b",
+          "id": 49520223,
+          "type": "header",
+          "name": "Hansi Flick [1296x729]",
+          "credit": "James Gill - Danehouse/Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/0803/r1697067_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "c76c50f785fca",
+          "id": 50230473,
+          "type": "header",
+          "name": "PSG Barcelona [1296x729]",
+          "credit": "(Photo by FRANCK FIFE / AFP via Getty Images)",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1020/r1733546_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Leboeuf's advice on how to 'cope' with defending against Raphinha",
+          "caption": "Frank Lebouef describes Barcelona captain Raphinha as an 'amazing player' after he scored the winning goal in the Champions League game vs. Manchester City.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1208/dm_261208_Leboeufs_advice_on_how_to_cope_with_defending_against_Raphinha/dm_261208_Leboeufs_advice_on_how_to_cope_with_defending_against_Raphinha.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50750760,
+      "headline": "Former LaLiga player Santi Mina begins four-year prison term for sexual abuse",
+      "description": "Former LaLiga player Santi Mina has begun a four-year prison sentence in Spain after being found guilty of sexual abuse in May 2022.",
+      "published": "2026-12-11T10:51:49Z",
+      "link": "https://www.espn.com/soccer/story/_/id/50750760/santi-mina-sexual-abuse-prison-sentence",
+      "images": [
+        {
+          "dataSourceIdentifier": "38a713df17645",
+          "id": 50539688,
+          "type": "header",
+          "name": "Football [1296x729]",
+          "alt": "08 November 2026, Baden-WÃ¼rttemberg, Freiburg im Breisgau: Soccer, Men: Bundesliga, SC Freiburg vs. 1. FC Union Berlin, Matchday 9, Europa-Park Stadium: A match ball lies at the corner of the field, ready for a corner kick. In the background stands an as",
+          "credit": "Fernando Gutierrez-Juarez/picture alliance via Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1120/r1748469_1296x729_16-9.jpg"
+        }
+      ]
+    },
+    {
+      "id": 50745909,
+      "headline": "Why Frank Leboeuf thinks it is 'already decided' Vinícius Jr. will leave Real Madrid",
+      "description": "Frank Lebouef says that Vinícius Jr. \"will pack his bags and leave Real Madrid very soon\".",
+      "published": "2026-12-10T22:50:25Z",
+      "link": "https://www.espn.com/video/clip/_/id/50745909/why-frank-leboeuf-thinks-already-decided-vinicius-jr-leave-real-madrid",
+      "images": [
+        {
+          "name": "Why Frank Leboeuf thinks it is 'already decided' Vinícius Jr. will leave Real Madrid",
+          "caption": "Frank Lebouef says that Vinícius Jr. \"will pack his bags and leave Real Madrid very soon\".",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/dm_261210_Why_Frank_Leboeuf_thinks_it_is_already_decided_Vinicius_Jr_will_leave_Real_Madrid/dm_261210_Why_Frank_Leboeuf_thinks_it_is_already_decided_Vinicius_Jr_will_leave_Real_Madrid.jpg"
+        }
+      ]
+    },
+    {
       "id": 50731453,
       "headline": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
       "description": "Spain's Supreme Court has unanimously upheld the acquittal of former Brazil player Dani Alves after a sexual assault conviction.",
@@ -156121,96 +157243,6 @@
           "height": 324,
           "width": 576,
           "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50696213,
-      "headline": "Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo",
-      "description": "Barcelona cruise past Celta Vigo 4-1 without Lamine Yamal to maintain their LaLiga lead, thanks to goals from Gavi, Anthony Gordon and two from Raphinha.",
-      "published": "2026-12-05T22:31:03Z",
-      "link": "https://www.espn.com/video/clip/_/id/50696213/gordon-stunner-raphinha-double-barcelona-hit-four-vs-celta-vigo",
-      "images": [
-        {
-          "name": "Gordon stunner and Raphinha double as Barcelona hit four vs. Celta Vigo",
-          "caption": "Barcelona cruise past Celta Vigo 4-1 without Lamine Yamal to maintain their LaLiga lead, thanks to goals from Gavi, Anthony Gordon and two from Raphinha.",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo/dm_261205_Gordon_stunner_and_Raphinha_double_as_Barcelona_hit_four_vs_Celta_Vigo.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50678813,
-      "headline": "Raphinha reaches 100 Barcelona goals to lead emphatic win without Yamal",
-      "description": "Raphinha reached 100 goals for Barcelona after scoring twice as Barcelona beat Celta Vigo 4-1 to extend their advantage at the top of LaLiga.",
-      "published": "2026-12-05T22:34:24Z",
-      "link": "http://www.espn.com/soccer/report/_/gameId/401882783",
-      "images": [
-        {
-          "dataSourceIdentifier": "9948066216abc",
-          "id": 50696018,
-          "type": "header",
-          "name": "Raphinha Barcelona celeb [1296x729]",
-          "caption": "Raphinha reacts after the first of his two goals in Barcelona's win over Celta Vigo.",
-          "alt": "Raphinha Dias of FC Barcelona celebrates after scoring his team's third goal during the LaLiga EA Sports 2026/27 match between FC Barcelona and RC Celta de Vigo at Spotify Camp Nou on December 05, 2026 in Barcelona, Spain.",
-          "credit": "Pedro Salado/Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1205/r1756068_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?",
-          "caption": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Barcelona's 4-1 over Celta Vigo in LaLiga.",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102/dm_261205_COM_SOC_Analysis_Was_BarcelonaE28099s_vi1102.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50684948,
-      "headline": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
-      "description": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goals.",
-      "published": "2026-12-07T11:47:24Z",
-      "link": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
-      "images": [
-        {
-          "dataSourceIdentifier": "0c18c9ca8654a",
-          "id": 50695851,
-          "type": "header",
-          "name": "Raphinha celebrates [1296x729]",
-          "credit": "Pedro Salado/Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1205/r1756061_1296x729_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Raphinha finds the back of the net for Barcelona",
-          "caption": "Raphinha finds the back of the net for Barcelona",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/d8c2c364-e451-403c-996a-ca3671c28bde/d8c2c364-e451-403c-996a-ca3671c28bde.jpg"
-        }
-      ]
-    },
-    {
-      "id": 50695903,
-      "headline": "Barcelona vs. Celta Vigo - Game Highlights",
-      "description": "Watch the Game Highlights from Barcelona vs. Celta Vigo, 12/06/2026",
-      "published": "2026-12-05T22:09:29Z",
-      "link": "https://www.espn.com/video/clip/_/id/50695903/barcelona-vs-celta-vigo-game-highlights",
-      "images": [
-        {
-          "name": "Barcelona vs. Celta Vigo - Game Highlights",
-          "caption": "Watch the Game Highlights from Barcelona vs. Celta Vigo, 12/06/2026",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/450f4fa8-1aa2-476d-a05f-97d124148be7/450f4fa8-1aa2-476d-a05f-97d124148be7.jpg"
         }
       ]
     }
@@ -156892,6 +157924,52 @@
       "away": {
         "id": 86,
         "name": "Real Madrid",
+        "logo": null
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "401915495",
+      "date": "2026-12-10T17:45Z",
+      "timestamp": 1796924700,
+      "status": null,
+      "competition": "Europa League",
+      "competitionShort": "UEL",
+      "round": null,
+      "home": {
+        "id": 176,
+        "name": "Marseille",
+        "logo": null
+      },
+      "away": {
+        "id": 85,
+        "name": "Celta Vigo",
+        "logo": null
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "401915490",
+      "date": "2026-12-10T20:00Z",
+      "timestamp": 1796932800,
+      "status": null,
+      "competition": "Europa League",
+      "competitionShort": "UEL",
+      "round": null,
+      "home": {
+        "id": 89,
+        "name": "Real Sociedad",
+        "logo": null
+      },
+      "away": {
+        "id": 21615,
+        "name": "Torreense",
         "logo": null
       },
       "score": {
@@ -165735,7 +166813,7 @@
     "experimentalAccuracy": 50,
     "officialTotal": 44,
     "experimentalTotal": 10,
-    "updatedAt": "2026-12-10T20:54:51.445Z",
+    "updatedAt": "2026-12-11T21:59:25.152Z",
     "note": "V3.1 permanece experimental hasta disponer de una muestra suficiente para comparar con V3.0."
   },
   "predictionBalanceV31": {
